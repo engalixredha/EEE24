@@ -1,0 +1,77 @@
+{
+  "books": [
+    {
+      "title": "Test Book One",
+      "author": "Sample Author",
+      "uploader": "ALI REDHA ADNAN",
+      "genre": "Programming",
+      "year": "2026",
+      "version": "",
+      "pages": 24,
+      "description": "Blank test book for checking the library layout.",
+      "file": "test-book-1.pdf",
+      "cover": "test-book-1.jpg"
+    },
+    {
+      "title": "Test Book Two",
+      "author": "Sample Author",
+      "uploader": "ALI REDHA ADNAN",
+      "genre": "Electronics",
+      "year": "2026",
+      "version": "",
+      "pages": 80,
+      "description": "Blank test book for checking the library layout.",
+      "file": "test-book-2.pdf",
+      "cover": "test-book-2.jpg"
+    },
+    {
+      "title": "Test Book Three",
+      "author": "Sample Author",
+      "uploader": "ALI REDHA ADNAN",
+      "genre": "Mathematics",
+      "year": "2026",
+      "version": "",
+      "pages": 200,
+      "description": "Blank test book for checking the library layout.",
+      "file": "test-book-3.pdf",
+      "cover": "test-book-3.jpg"
+    },
+    {
+      "title": "Test Book Four",
+      "author": "Sample Author",
+      "uploader": "ALI REDHA ADNAN",
+      "genre": "Computer Science",
+      "year": "2026",
+      "version": "",
+      "pages": 48,
+      "description": "Blank test book for checking the library layout.",
+      "file": "test-book-4.pdf",
+      "cover": "test-book-4.jpg"
+    },
+    {
+      "title": "Test Book Five",
+      "author": "Sample Author",
+      "uploader": "ALI REDHA ADNAN",
+      "genre": "Physics",
+      "year": "2026",
+      "version": "",
+      "pages": 140,
+      "description": "Blank test book for checking the library layout.",
+      "file": "test-book-5.pdf",
+      "cover": "test-book-5.jpg"
+    },
+    {
+      "title": "Test Book Six",
+      "author": "Sample Author",
+      "uploader": "ALI REDHA ADNAN",
+      "genre": "Other",
+      "year": "2026",
+      "version": "",
+      "pages": 320,
+      "description": "Blank test book for checking the library layout.",
+      "file": "test-book-6.pdf",
+      "cover": "test-book-6.jpg"
+    }
+  ],
+  "research": []
+}
