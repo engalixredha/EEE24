@@ -1,0 +1,287 @@
+{
+  "collection": "Engineering university textbooks (compressed)",
+  "note": "Titles/authors/editions come from filenames and PDF metadata; subjects and topics are general knowledge of each book, not read from the files. 'author', 'course' and 'tags' were added so the site can read each entry directly.",
+  "books": [
+    {
+      "file": "Bhatt_Engineering_Drawing.pdf",
+      "title": "Engineering Drawing",
+      "authors": [
+        "N. D. Bhatt"
+      ],
+      "author": "N. D. Bhatt",
+      "edition": null,
+      "subject": "Engineering Graphics",
+      "pages": 738,
+      "size_mb": 18.2,
+      "key_topics": "Orthographic projection, sections, isometric views, development of surfaces, intersections, machine drawing basics",
+      "original_filename": "ENGINEERING DRAWING BY ND BHATT 1_250115_132927 (2).pdf",
+      "notes": "Scanned book (page images, no selectable text). Recompressed at about 130 dpi black-and-white.",
+      "course": "Engineering Graphics",
+      "tags": [
+        "Orthographic projection",
+        "sections",
+        "isometric views",
+        "development of surfaces",
+        "intersections"
+      ]
+    },
+    {
+      "file": "Boylestad_Nashelsky_Electronic_Devices_and_Circuit_Theory_11th_Ed.pdf",
+      "title": "Electronic Devices and Circuit Theory",
+      "authors": [
+        "Robert L. Boylestad",
+        "Louis Nashelsky"
+      ],
+      "author": "Robert L. Boylestad & Louis Nashelsky",
+      "edition": "11th",
+      "subject": "Electronics",
+      "pages": 927,
+      "size_mb": 18.1,
+      "key_topics": "Semiconductor diodes, BJT and FET biasing and amplifiers, frequency response, op-amps, feedback, oscillators, power amplifiers",
+      "original_filename": "Electronic Devices and Circuit Theory - 11th Edition (2).pdf",
+      "notes": "Authors are from general knowledge; the PDF metadata only gives an ISBN-style title.",
+      "course": "Electronics",
+      "tags": [
+        "Semiconductor diodes",
+        "BJT and FET biasing and amplifiers",
+        "frequency response",
+        "op-amps",
+        "feedback"
+      ]
+    },
+    {
+      "file": "Floyd_Electronic_Devices_Conventional_Current_Version.pdf",
+      "title": "Electronic Devices (Conventional Current Version)",
+      "authors": [
+        "Thomas L. Floyd"
+      ],
+      "author": "Thomas L. Floyd",
+      "edition": null,
+      "subject": "Electronics",
+      "pages": 976,
+      "size_mb": 17.4,
+      "key_topics": "Diodes, BJTs, FETs, amplifiers, op-amps, thyristors, oscillators, power supplies",
+      "original_filename": "_Electronic_Devices_Conventional_Current_Version_by_Thomas_L_Floyd (1).pdf",
+      "notes": "Edition not stated in the filename or metadata.",
+      "course": "Electronics",
+      "tags": [
+        "Diodes",
+        "BJTs",
+        "FETs",
+        "amplifiers",
+        "op-amps"
+      ]
+    },
+    {
+      "file": "Hayt_Buck_Engineering_Electromagnetics_8th_Ed.pdf",
+      "title": "Engineering Electromagnetics",
+      "authors": [
+        "William H. Hayt Jr.",
+        "John A. Buck"
+      ],
+      "author": "William H. Hayt Jr. & John A. Buck",
+      "edition": "8th",
+      "subject": "Electromagnetics",
+      "pages": 614,
+      "size_mb": 9.9,
+      "key_topics": "Vector analysis, Coulomb's law, Gauss's law, potential, Maxwell's equations, wave propagation, transmission lines",
+      "original_filename": "Engineering-Electromagnetics-by-William-Hyatt-8th-Edition (2).pdf",
+      "notes": "Original filename spelled the author 'Hyatt'; correct spelling is Hayt. Co-author Buck is from general knowledge of the 8th edition (PDF metadata lists only Hayt).",
+      "course": "Electromagnetics",
+      "tags": [
+        "Vector analysis",
+        "Coulomb's law",
+        "Gauss's law",
+        "potential",
+        "Maxwell's equations"
+      ]
+    },
+    {
+      "file": "Lay_Lay_McDonald_Linear_Algebra_and_Its_Applications_Global_Ed.pdf",
+      "title": "Linear Algebra and Its Applications",
+      "authors": [
+        "David C. Lay",
+        "Steven R. Lay",
+        "Judi J. McDonald"
+      ],
+      "author": "David C. Lay, Steven R. Lay & Judi J. McDonald",
+      "edition": "Global Edition",
+      "subject": "Linear Algebra",
+      "pages": 579,
+      "size_mb": 8.9,
+      "key_topics": "Linear systems, matrix algebra, determinants, vector spaces, eigenvalues and eigenvectors, orthogonality, least squares, symmetric matrices",
+      "original_filename": "Linear_algebra_and_its_applications_by_Lay_David_CLay_Steven_RMcDonald (2).pdf",
+      "course": "Linear Algebra",
+      "tags": [
+        "Linear systems",
+        "matrix algebra",
+        "determinants",
+        "vector spaces",
+        "eigenvalues and eigenvectors"
+      ]
+    },
+    {
+      "file": "Mano_Ciletti_Digital_Design_Global_Ed.pdf",
+      "title": "Digital Design: With an Introduction to the Verilog HDL, VHDL, and SystemVerilog",
+      "authors": [
+        "M. Morris Mano",
+        "Michael D. Ciletti"
+      ],
+      "author": "M. Morris Mano & Michael D. Ciletti",
+      "edition": "Global Edition (2018)",
+      "subject": "Digital Logic / HDL",
+      "pages": 712,
+      "size_mb": 7.7,
+      "key_topics": "Boolean algebra, combinational and sequential logic, registers and counters, memory, HDL design (Verilog/VHDL), FSMs",
+      "original_filename": "Michael_Ciletti_M_Morris_Mano_Digital_Design_Global_Edition_2018 (2).pdf",
+      "notes": "Subtitle is from general knowledge of this edition; PDF metadata title is 'Digital Design, EBook, Global Edition'.",
+      "course": "Digital Logic / HDL",
+      "tags": [
+        "Boolean algebra",
+        "combinational and sequential logic",
+        "registers and counters",
+        "memory",
+        "HDL design (Verilog/VHDL)"
+      ]
+    },
+    {
+      "file": "Montgomery_Runger_Applied_Statistics_and_Probability_for_Engineers_6th_Ed.pdf",
+      "title": "Applied Statistics and Probability for Engineers",
+      "authors": [
+        "Douglas C. Montgomery",
+        "George C. Runger"
+      ],
+      "author": "Douglas C. Montgomery & George C. Runger",
+      "edition": "6th",
+      "subject": "Statistics / Probability",
+      "pages": 836,
+      "size_mb": 11.3,
+      "key_topics": "Descriptive statistics, probability distributions, confidence intervals, hypothesis testing, regression, ANOVA, design of experiments, quality control",
+      "original_filename": "Applied Statistics and Probability for Engineering (2).pdf",
+      "course": "Statistics / Probability",
+      "tags": [
+        "Descriptive statistics",
+        "probability distributions",
+        "confidence intervals",
+        "hypothesis testing",
+        "regression"
+      ]
+    },
+    {
+      "file": "Ross_A_First_Course_in_Probability_8th_Ed.pdf",
+      "title": "A First Course in Probability",
+      "authors": [
+        "Sheldon Ross"
+      ],
+      "author": "Sheldon Ross",
+      "edition": "8th",
+      "subject": "Probability",
+      "pages": 545,
+      "size_mb": 2.3,
+      "key_topics": "Combinatorial analysis, axioms of probability, conditional probability and independence, random variables, expectation, limit theorems, simulation",
+      "original_filename": "Ross_8th_ed_English (2).pdf",
+      "course": "Probability",
+      "tags": [
+        "Combinatorial analysis",
+        "axioms of probability",
+        "conditional probability and independence",
+        "random variables",
+        "expectation"
+      ]
+    },
+    {
+      "file": "Sadiku_Elements_of_Electromagnetics.pdf",
+      "title": "Elements of Electromagnetics",
+      "authors": [
+        "Matthew N. O. Sadiku"
+      ],
+      "author": "Matthew N. O. Sadiku",
+      "edition": null,
+      "subject": "Electromagnetics",
+      "pages": 926,
+      "size_mb": 22.4,
+      "key_topics": "Vector calculus, electrostatics, magnetostatics, Maxwell's equations, waves, transmission lines, waveguides, antennas, numerical methods",
+      "original_filename": "Elements of Electromagnetics - Sadiku_ Matthew N O_ (2).pdf",
+      "notes": "Edition not stated in the filename or metadata.",
+      "course": "Electromagnetics",
+      "tags": [
+        "Vector calculus",
+        "electrostatics",
+        "magnetostatics",
+        "Maxwell's equations",
+        "waves"
+      ]
+    },
+    {
+      "file": "Serway_Jewett_Physics_for_Scientists_and_Engineers_6th_Ed.pdf",
+      "title": "Physics for Scientists and Engineers",
+      "authors": [
+        "Raymond A. Serway",
+        "John W. Jewett Jr."
+      ],
+      "author": "Raymond A. Serway & John W. Jewett Jr.",
+      "edition": "6th",
+      "subject": "Physics",
+      "pages": 1382,
+      "size_mb": 34.4,
+      "key_topics": "Mechanics, waves, thermodynamics, electricity and magnetism, optics, modern physics",
+      "original_filename": "physics_for_scientists_and_engineers_6th_edn_r_a_serway_j_w_jewett (2).pdf",
+      "course": "Physics",
+      "tags": [
+        "Mechanics",
+        "waves",
+        "thermodynamics",
+        "electricity and magnetism",
+        "optics"
+      ]
+    },
+    {
+      "file": "Thomas_Weir_Hass_Thomas_Calculus_12th_Ed.pdf",
+      "title": "Thomas' Calculus",
+      "authors": [
+        "George B. Thomas Jr.",
+        "Maurice D. Weir",
+        "Joel Hass"
+      ],
+      "author": "George B. Thomas Jr., Maurice D. Weir & Joel Hass",
+      "edition": "12th (2012)",
+      "subject": "Calculus",
+      "pages": 1211,
+      "size_mb": 15.0,
+      "key_topics": "Limits, derivatives, integrals, sequences and series, multivariable calculus, vector fields, line/surface integrals",
+      "original_filename": "Thomas20Calculus2012th20Edition20D8A7D987D8AFD8A7D8A120D8A7D984 (2).pdf",
+      "notes": "Original filename had garbled Arabic text; authors are from general knowledge of the 12th edition.",
+      "course": "Calculus",
+      "tags": [
+        "Limits",
+        "derivatives",
+        "integrals",
+        "sequences and series",
+        "multivariable calculus"
+      ]
+    },
+    {
+      "file": "Zill_Advanced_Engineering_Mathematics.pdf",
+      "title": "Advanced Engineering Mathematics",
+      "authors": [
+        "Dennis G. Zill"
+      ],
+      "author": "Dennis G. Zill",
+      "edition": null,
+      "subject": "Engineering Mathematics",
+      "pages": 1047,
+      "size_mb": 10.7,
+      "key_topics": "ODEs, Laplace transforms, series solutions, Fourier series, PDEs, vector calculus, complex analysis, numerical methods",
+      "original_filename": "Dennis_G_Zill_Advanced_Engineering_Mathematics_2016_Jones_Bartlett (2).pdf",
+      "notes": "Filename gives the year 2016 and publisher Jones & Bartlett; edition not confirmed.",
+      "course": "Engineering Mathematics",
+      "tags": [
+        "ODEs",
+        "Laplace transforms",
+        "series solutions",
+        "Fourier series",
+        "PDEs"
+      ]
+    }
+  ]
+}
