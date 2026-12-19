@@ -9,6 +9,7 @@
         "N. D. Bhatt"
       ],
       "author": "N. D. Bhatt",
+      "student": "SURA GHAITH",
       "edition": null,
       "subject": "Engineering Graphics",
       "pages": 738,
@@ -33,6 +34,7 @@
         "Louis Nashelsky"
       ],
       "author": "Robert L. Boylestad & Louis Nashelsky",
+      "student": "SURA GHAITH",
       "edition": "11th",
       "subject": "Electronics",
       "pages": 927,
@@ -56,6 +58,7 @@
         "Thomas L. Floyd"
       ],
       "author": "Thomas L. Floyd",
+      "student": "SURA GHAITH",
       "edition": null,
       "subject": "Electronics",
       "pages": 976,
@@ -80,6 +83,7 @@
         "John A. Buck"
       ],
       "author": "William H. Hayt Jr. & John A. Buck",
+      "student": "SURA GHAITH",
       "edition": "8th",
       "subject": "Electromagnetics",
       "pages": 614,
@@ -105,6 +109,7 @@
         "Judi J. McDonald"
       ],
       "author": "David C. Lay, Steven R. Lay & Judi J. McDonald",
+      "student": "SURA GHAITH",
       "edition": "Global Edition",
       "subject": "Linear Algebra",
       "pages": 579,
@@ -128,6 +133,7 @@
         "Michael D. Ciletti"
       ],
       "author": "M. Morris Mano & Michael D. Ciletti",
+      "student": "SURA GHAITH",
       "edition": "Global Edition (2018)",
       "subject": "Digital Logic / HDL",
       "pages": 712,
@@ -152,6 +158,7 @@
         "George C. Runger"
       ],
       "author": "Douglas C. Montgomery & George C. Runger",
+      "student": "SURA GHAITH",
       "edition": "6th",
       "subject": "Statistics / Probability",
       "pages": 836,
@@ -174,6 +181,7 @@
         "Sheldon Ross"
       ],
       "author": "Sheldon Ross",
+      "student": "SURA GHAITH",
       "edition": "8th",
       "subject": "Probability",
       "pages": 545,
@@ -196,6 +204,7 @@
         "Matthew N. O. Sadiku"
       ],
       "author": "Matthew N. O. Sadiku",
+      "student": "SURA GHAITH",
       "edition": null,
       "subject": "Electromagnetics",
       "pages": 926,
@@ -213,29 +222,6 @@
       ]
     },
     {
-      "file": "Serway_Jewett_Physics_for_Scientists_and_Engineers_6th_Ed.pdf",
-      "title": "Physics for Scientists and Engineers",
-      "authors": [
-        "Raymond A. Serway",
-        "John W. Jewett Jr."
-      ],
-      "author": "Raymond A. Serway & John W. Jewett Jr.",
-      "edition": "6th",
-      "subject": "Physics",
-      "pages": 1382,
-      "size_mb": 34.4,
-      "key_topics": "Mechanics, waves, thermodynamics, electricity and magnetism, optics, modern physics",
-      "original_filename": "physics_for_scientists_and_engineers_6th_edn_r_a_serway_j_w_jewett (2).pdf",
-      "course": "Physics",
-      "tags": [
-        "Mechanics",
-        "waves",
-        "thermodynamics",
-        "electricity and magnetism",
-        "optics"
-      ]
-    },
-    {
       "file": "Thomas_Weir_Hass_Thomas_Calculus_12th_Ed.pdf",
       "title": "Thomas' Calculus",
       "authors": [
@@ -244,6 +230,7 @@
         "Joel Hass"
       ],
       "author": "George B. Thomas Jr., Maurice D. Weir & Joel Hass",
+      "student": "SURA GHAITH",
       "edition": "12th (2012)",
       "subject": "Calculus",
       "pages": 1211,
@@ -267,6 +254,7 @@
         "Dennis G. Zill"
       ],
       "author": "Dennis G. Zill",
+      "student": "SURA GHAITH",
       "edition": null,
       "subject": "Engineering Mathematics",
       "pages": 1047,
