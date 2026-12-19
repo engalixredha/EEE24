@@ -3515,4 +3515,21 @@ el.addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return;const m
 build();setInterval(build,36e5);{let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(build,150)})}
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)build()})})();
 </script>
+<style id="nocopy">
+/* no text selection anywhere (typing fields stay usable) and no dragging / saving of images */
+html,body,body *,#pdfr .textLayer,#pdfr .textLayer *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}
+input,textarea,select,[contenteditable="true"],input *,textarea *{-webkit-user-select:text!important;user-select:text!important}
+img,svg,canvas,video{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none!important}
+::selection{background:transparent}input::selection,textarea::selection{background:#4d86ff66}
+</style>
+<script>
+(()=>{const ed=t=>t&&t.closest&&t.closest("input,textarea,select,[contenteditable=true]");
+document.addEventListener("contextmenu",e=>{if(!ed(e.target))e.preventDefault()});
+document.addEventListener("selectstart",e=>{if(!ed(e.target))e.preventDefault()});
+document.addEventListener("dragstart",e=>{if(!ed(e.target)&&e.target.closest&&e.target.closest("img,svg,canvas,a"))e.preventDefault()});
+document.addEventListener("copy",e=>{if(!ed(e.target))e.preventDefault()});
+document.addEventListener("cut",e=>{if(!ed(e.target))e.preventDefault()});
+const nd=r=>{(r.querySelectorAll?r.querySelectorAll("img:not([draggable])"):[]).forEach(i=>i.setAttribute("draggable","false"))};
+nd(document);new MutationObserver(m=>m.forEach(x=>x.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.tagName==="IMG"&&!n.hasAttribute("draggable"))n.setAttribute("draggable","false");nd(n)}}))).observe(document.documentElement,{childList:true,subtree:true})})();
+</script>
 </body></html>
