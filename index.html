@@ -170,8 +170,8 @@ footer{text-align:center;padding:64px 20px calc(32px + env(safe-area-inset-botto
 #profile .pport{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding:13px 18px;border:1px solid var(--l);border-radius:999px;color:#fff;text-decoration:none;font-weight:500;text-align:left}
 #profile .pport small{display:block;font-size:.76rem;opacity:.65;font-weight:400;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#profile .pport i{font-style:normal;font-size:1.3rem}
 #profile .pport{transition:background .25s,transform .25s}#profile .pport:hover,#profile .pport:focus-visible{background:#4d86ff33;outline:0;transform:translateY(-2px)}
-#profile .psig{margin-top:14px;padding:14px 18px 10px;border-radius:14px;background:#f6f1e4;color:#5a6a99;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
-#profile .psig img{display:block;max-width:100%;max-height:90px;margin:0 auto 6px}
+#profile .psig{margin-top:14px;padding:18px 18px 12px;border-radius:14px;background:transparent;border:1px solid #4d86ff55;color:#9fb4e8;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+#profile .psig img{display:block;max-width:100%;max-height:130px;margin:0 auto 8px;overflow:visible}
 /* library uploads card on the profile */
 #profile .plib{margin-top:12px;padding:14px 16px 14px;border-radius:18px;border:1px solid #4d86ff33;background:#ffffff08;text-align:left}
 #profile .plgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
@@ -1324,30 +1324,33 @@ background:radial-gradient(90% 70% at 0 0,#1a46a866,transparent 62%),radial-grad
 @media(max-width:759px){#tripv .tmapc{margin-left:-20px;margin-right:-20px}#tripv .tmapw{border-radius:0;border-left:0;border-right:0}}
 @media(max-width:759px){#tripv .tmap .tm-t1{font-size:18px}#tripv .tmap .tm-t2{font-size:11px;letter-spacing:1.6px}#tripv .tmap .tm-lg{font-size:15px}#tripv .tmap .tm-city{font-size:14px}#tripv .tmap .tm-river{font-size:12px}}
 #tripv .tsig{max-width:440px;margin:38px auto 0}#tripv .tsig .tkick{margin:0 0 12px}
-#tripv .tsf{padding:10px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px #4d86ff55,0 24px 44px -24px #000}#tripv .tsf img{display:block;width:100%;height:auto;border-radius:8px;aspect-ratio:auto;object-fit:contain}
+#tripv .tsf{padding:10px;border-radius:16px;background:transparent;box-shadow:0 0 0 1px #4d86ff55}#tripv .tsf img{display:block;width:100%;height:auto;border-radius:8px;aspect-ratio:auto;object-fit:contain}
+/* narrow screens: the signatures strip is turned counterclockwise into a tall card so it is bigger; widescreen (below) keeps it upright */
+@media(max-width:759.98px){
+#tripv .tsf:has(>img){position:relative;aspect-ratio:3/5;container-type:size}
+#tripv .tsf:has(>img)>img{position:absolute;left:50%;top:50%;width:calc(100cqh - 20px);height:auto;max-width:none;max-height:calc(100cqw - 20px);object-fit:contain;border-radius:0;transform:translate(-50%,-50%) rotate(-90deg)}
+}
 #tripv .tsf.soon{display:grid;place-items:center;aspect-ratio:3/4;padding:18px;background:#ffffff0d;border:1px dashed #4d86ff66;box-shadow:none;color:#9fb4e8;font-size:.95rem}
 #tripv .tpost{max-width:480px;margin:38px auto 0}
 #tripv .tcar{position:relative;border-radius:18px;overflow:hidden;background:#000b2a;border:1px solid #4d86ff44;box-shadow:inset 0 1px 0 #ffffff14,0 30px 50px -30px #000}
-#tripv .tcs{display:flex;aspect-ratio:4/5;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}#tripv .tcs::-webkit-scrollbar{display:none}
+#tripv .tcs{display:flex;aspect-ratio:1/1;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}#tripv .tcs::-webkit-scrollbar{display:none}
 #tripv .tsl{flex:none;width:100%;height:100%;scroll-snap-align:center;position:relative}#tripv .tsl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #tripv .tph0{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:8px;background:linear-gradient(165deg,#0a2f8f,#000d30);color:#cfdcff}#tripv .tph0 svg{width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:1.4}#tripv .tph0 small{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#ffffffb3}
 #tripv .tcn{position:absolute;right:12px;top:12px;padding:3px 10px;border-radius:999px;background:#000d30b3;font-size:.72rem;font-weight:500;font-variant-numeric:tabular-nums;pointer-events:none}
-#tripv .tar{position:absolute;top:50%;width:34px;height:34px;margin-top:-17px;padding:0;border:0;border-radius:50%;background:#ffffffe6;color:#001548;display:grid;place-items:center;cursor:pointer}#tripv .tar.l{left:10px}#tripv .tar.r{right:10px}#tripv .tar[hidden]{display:none}#tripv .tar svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.4}
+#tripv .tar{position:absolute;top:50%;width:26px;height:26px;margin-top:-13px;padding:0;border:1px solid #ffffff40;border-radius:50%;background:#00154833;color:#ffffffe6;display:grid;place-items:center;cursor:pointer;transition:background .2s}#tripv .tar:hover,#tripv .tar:focus-visible{background:#00154899;outline:0}#tripv .tar.l{left:8px}#tripv .tar.r{right:8px}#tripv .tar[hidden]{display:none}#tripv .tar svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.4}
 #tripv .tcap{margin:12px 2px 0;text-align:left;color:#cfdcff}
 #tripv .tic.pf{width:104px;height:104px;padding:0;overflow:hidden;background:#000d30}#tripv .tic.pf img{display:block;width:100%;height:100%;object-fit:cover}
 #tripv .tmapw{position:relative;cursor:zoom-in}#tripv .tmex{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;background:#000d30b3;border:1px solid #4d86ff66;color:#fff;font:500 .7rem Roboto,Poppins,system-ui,sans-serif;letter-spacing:.04em;pointer-events:none}#tripv .tmex svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2}
 #tmfs{position:fixed;inset:0;z-index:70;overflow:hidden;cursor:zoom-out;background:radial-gradient(120% 60% at 50% 0,#0a2f8f,#001548 55%,#000d30)}#tmfs .tmin{position:absolute;left:0;top:0;transform-origin:0 0}#tmfs svg{display:block;width:100%;height:100%}
 #tmfs .tmx{position:absolute;z-index:1;top:calc(14px + env(safe-area-inset-top,0px));right:16px;padding:8px 18px;border:1px solid var(--l);border-radius:999px;background:#001548cc;color:#fff;font:500 .95rem Roboto,Poppins,system-ui,sans-serif;cursor:pointer}
-/* widescreen trip page: signatures turned counterclockwise into a landscape card, photos side by side in a row you scroll sideways */
+/* widescreen trip page: signatures stay upright and fit the box, photos side by side in a row you scroll sideways */
 @media(min-width:760px){
-#tripv .tsig{max-width:640px}
-#tripv .tsf:has(>img){position:relative;aspect-ratio:4/3;container-type:size}
-#tripv .tsf:has(>img)>img{position:absolute;left:50%;top:50%;width:100cqh;height:auto;max-height:100cqw;object-fit:contain;transform:translate(-50%,-50%) rotate(-90deg)}
+#tripv .tsig{max-width:820px}
 #tripv .tpost{max-width:none}
 #tripv .tcs{aspect-ratio:auto;height:420px;gap:12px;scroll-snap-type:none;scrollbar-width:thin;scrollbar-color:#4d86ff #ffffff14}
 #tripv .tcs::-webkit-scrollbar{display:block;height:8px}#tripv .tcs::-webkit-scrollbar-track{background:#ffffff14}#tripv .tcs::-webkit-scrollbar-thumb{background:#4d86ff;border-radius:4px}
-#tripv .tsl{width:auto;aspect-ratio:4/5;scroll-snap-align:none}
-#tripv .tcn,#tripv .tar{display:none}
+#tripv .tsl{width:auto;aspect-ratio:1/1;scroll-snap-align:none}
+#tripv .tcn{display:none}
 }
 </style>
 <div id="tripv" hidden role="dialog" aria-modal="true" aria-label="Trip profile"></div>
@@ -2395,16 +2398,18 @@ const TRIPS=[{d:"2026-12-02",name:"Trip to the airport",place:"",time:"",meet:""
 const CPLANE=icon("plane");
 const actsOn=d=>ACTS.filter(a=>a.d===ymd(d));
 const tripv=$("tripv");let tripFrom=null;
-const tripPic=u=>new Promise(r=>{const i=new Image();i.onload=()=>r(1);i.onerror=()=>r(0);i.src=u}),
+const tripImg=u=>new Promise(r=>{const i=new Image();i.onload=()=>r(1);i.onerror=()=>r(0);i.src=u}),
+// asks the server if the file exists (HEAD request) so the big photos are only downloaded when they are shown; falls back to loading the image if that is not possible
+tripPic=u=>/^https?:$/.test(location.protocol)?fetch(u,{method:"HEAD",cache:"no-cache"}).then(x=>x.ok&&/^image\//.test(x.headers.get("content-type")||"image/")?1:0).catch(()=>tripImg(u)):tripImg(u),
 tripFirst=async a=>{for(const n of a||[])if(await tripPic(TRIP_DIR+n))return TRIP_DIR+n;return""},
 tripFind=t=>t._pp||(t._pp=(async()=>{const[pf,sg]=await Promise.all([tripFirst(t.pfp),tripFirst(t.sign)]),ph=[];if(t.shots!=null)for(let i=1,end=false;i<500&&!end;i+=8){const r=await Promise.all(Array.from({length:8},(_,k)=>{const u=TRIP_DIR+t.shots+(i+k)+".jpg";return tripPic(u).then(ok=>ok?u:"")}));for(const u of r){if(!u){end=true;break}ph.push(u)}}return t._p={pf,sg,ph}})()),
 tripView=t=>{const p=t._p||{};return{pf:p.pf||"",sg:t.sig||p.sg||"",ph:(t.photos&&t.photos.length?t.photos:p.ph||[]).filter(Boolean),pend:!t._p&&!!(t.pfp||t.sign||t.shots)}},
 tripIcon=(t,v)=>v.pf?`<img src="${esc(v.pf)}" alt="${esc(t.name)}">`:CPLANE,
 tripSig=(t,v)=>"sig" in t?`<section class="tsig"><p class="tkick">All our signatures</p>${v.sg?`<div class="tsf"><img src="${esc(v.sg)}" alt="Everyone's signatures together" loading="lazy"></div>`:`<div class="tsf soon">${v.pend?"":"Signatures image coming soon"}</div>`}</section>`:"",
-tripPost=(t,v)=>{const ph=v.ph,n=Math.max(1,ph.length),sl=ph.length?ph.map(p=>`<div class="tsl"><img src="${esc(p)}" alt="" loading="lazy" draggable="false"></div>`).join(""):`<div class="tsl"><div class="tph0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4M15 9h.01"/></svg><small>${v.pend?"":"Trip photos coming soon"}</small></div></div>`;
+tripPost=(t,v)=>{const ph=v.ph,n=Math.max(1,ph.length),sl=ph.length?ph.map(p=>`<div class="tsl"><img src="${esc(p)}" alt="" loading="lazy" decoding="async" draggable="false"></div>`).join(""):`<div class="tsl"><div class="tph0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4M15 9h.01"/></svg><small>${v.pend?"":"Trip photos coming soon"}</small></div></div>`;
 return t.post||ph.length?`<div class="tpost"><div class="tcar"><div class="tcs">${sl}</div>${n>1?`<span class="tcn">1/${n}</span><button type="button" class="tar l" aria-label="Previous photo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="tar r" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>`:""}</div>${t.text?`<p class="tcap">${esc(t.text)}</p>`:""}</div>`:""},
 tripBind=n=>{const cs=tripv.querySelector(".tpost .tcs");if(!cs)return;const pe=cs.parentNode,cn=pe.querySelector(".tcn"),al=pe.querySelector(".tar.l"),ar=pe.querySelector(".tar.r");if(!cn)return;
-cs.addEventListener("scroll",()=>{const i=Math.round(cs.scrollLeft/cs.clientWidth);cn.textContent=(i+1)+"/"+n;al.hidden=i===0;ar.hidden=i===n-1},{passive:true});
+cs.addEventListener("scroll",()=>{const i=Math.round(cs.scrollLeft/cs.clientWidth);cn.textContent=(i+1)+"/"+n;al.hidden=cs.scrollLeft<4;ar.hidden=cs.scrollLeft+cs.clientWidth>=cs.scrollWidth-4},{passive:true});
 pe.addEventListener("click",e=>{const b=e.target.closest(".tar");if(b)cs.scrollBy({left:b.classList.contains("r")?cs.clientWidth:-cs.clientWidth,behavior:"smooth"})})};
 function tripFill(t){const tw=tripv.querySelector('.tw[data-trip="'+t.d+'"]');if(!tw||tripv.hidden)return;const v=tripView(t),ic=tw.querySelector(".tic");ic.classList.toggle("pf",!!v.pf);ic.innerHTML=tripIcon(t,v);
 const sg=tw.querySelector(".tsig");if(sg)sg.outerHTML=tripSig(t,v);const po=tw.querySelector(".tpost"),ph=tripPost(t,v);if(po)po.outerHTML=ph;else if(ph)tw.insertAdjacentHTML("beforeend",ph);tripBind(Math.max(1,v.ph.length))}
