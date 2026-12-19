@@ -1,0 +1,4 @@
+{
+ "_help": "One entry per post, in the order they appear. folder = the post's folder inside assets/posts/ (default post-1, post-2, ... by position). photos = file names inside that folder (one photo = single picture, several = swipeable). Optional per post: tag, text (#hashtags turn blue), date YYYY-MM-DD, avatar (letters in the round badge, default E28), hue 0-360 (colour of the placeholder when a photo is missing), layout 'single' (show only the first photo), hidden true (skip it), sample true (shows an 'Example' badge). A photo can also be {\"file\":\"1.jpg\",\"alt\":\"description\"}.",
+ "posts": []
+}

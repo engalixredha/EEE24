@@ -1,0 +1,13 @@
+{
+ "_help": "One entry per paper on the board, in order. title and text are required to show anything; use \\n in text for a new line. Optional: color (paper colour, e.g. #fff3b0).",
+ "news": [
+  {
+   "title": "Grades are out",
+   "text": "The Probability and Magnetic Fields grades are out."
+  },
+  {
+   "title": "Final exam tomorrow",
+   "text": "The Advanced Machines Laboratory final is tomorrow."
+  }
+ ]
+}

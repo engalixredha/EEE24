@@ -1,0 +1,25 @@
+{
+ "_help": "One entry per activity. Required: date (YYYY-MM-DD) and title. Optional: time (e.g. 12:00 PM), place, about, bring (what students should prepare), icons (names such as food, camera, machine, bolt, final, lab, circuits, power, holiday). An activity is listed under Upcoming until its day passes and always appears on the calendar. exam true = it is an exam: calendar square, countdown and timeline only, not listed under Upcoming (optional: deadline 'YYYY-MM-DDTHH:MM:00' and when 'Monday, 21 December 2026, 8:30 AM' to override what is worked out from date and time).",
+ "activities": [
+  {
+   "date": "2026-12-20",
+   "title": "EEE28 Launch",
+   "time": "12:00 PM",
+   "icons": [
+    "food",
+    "camera"
+   ],
+   "about": "Lunch at 12 PM, photos and events together, including a photo guessing activity."
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Advanced Machines Lab Final Exam",
+   "time": "8:30 AM",
+   "exam": true,
+   "icons": [
+    "machine",
+    "bolt"
+   ]
+  }
+ ]
+}
