@@ -1,0 +1,375 @@
+{
+ "_help": "Everything the calendar shows besides your own activities and trips. f1 = one entry per Grand Prix: date is RACE DAY (the calendar fills the 3 days of the weekend ending on it), name, circuit. matches = one entry per game: date YYYY-MM-DD, home and away (use real-madrid or barcelona for those two clubs so their crests show, plain text for any other team), optional time (e.g. 21:00) and comp (competition). A game between the two clubs (El Clasico) must be ONE entry with home and away both set to the clubs; it shows both crests and the El Clasico label. deadlines and events are optional extras (same format as data.json). Dates for 2027 matches are the scheduled La Liga weekend slots; La Liga confirms exact days and kick-off times a few weeks before each round, so adjust any that move.",
+ "deadlines": [],
+ "events": [],
+ "f1": [
+  {
+   "name": "Bahrain Grand Prix",
+   "circuit": "Bahrain International Circuit",
+   "date": "2027-03-14"
+  },
+  {
+   "name": "Saudi Arabian Grand Prix",
+   "circuit": "Jeddah Corniche Circuit",
+   "date": "2027-03-21"
+  },
+  {
+   "name": "Australian Grand Prix",
+   "circuit": "Albert Park Circuit, Melbourne",
+   "date": "2027-04-04"
+  },
+  {
+   "name": "Japanese Grand Prix",
+   "circuit": "Suzuka Circuit",
+   "date": "2027-04-11"
+  },
+  {
+   "name": "Chinese Grand Prix",
+   "circuit": "Shanghai International Circuit",
+   "date": "2027-04-18"
+  },
+  {
+   "name": "Miami Grand Prix",
+   "circuit": "Miami International Autodrome",
+   "date": "2027-05-02"
+  },
+  {
+   "name": "Canadian Grand Prix",
+   "circuit": "Circuit Gilles Villeneuve, Montreal",
+   "date": "2027-05-23"
+  },
+  {
+   "name": "Monaco Grand Prix",
+   "circuit": "Circuit de Monaco",
+   "date": "2027-06-06"
+  },
+  {
+   "name": "Portuguese Grand Prix",
+   "circuit": "Algarve International Circuit, Portimao",
+   "date": "2027-06-20"
+  },
+  {
+   "name": "British Grand Prix",
+   "circuit": "Silverstone Circuit",
+   "date": "2027-07-04"
+  },
+  {
+   "name": "Austrian Grand Prix",
+   "circuit": "Red Bull Ring, Spielberg",
+   "date": "2027-07-11"
+  },
+  {
+   "name": "Belgian Grand Prix",
+   "circuit": "Spa-Francorchamps",
+   "date": "2027-07-25"
+  },
+  {
+   "name": "Hungarian Grand Prix",
+   "circuit": "Hungaroring, Budapest",
+   "date": "2027-08-01"
+  },
+  {
+   "name": "Italian Grand Prix",
+   "circuit": "Autodromo Nazionale Monza",
+   "date": "2027-09-05"
+  },
+  {
+   "name": "Spanish Grand Prix",
+   "circuit": "Madring, Madrid",
+   "date": "2027-09-12"
+  },
+  {
+   "name": "Azerbaijan Grand Prix",
+   "circuit": "Baku City Circuit",
+   "date": "2027-09-26"
+  },
+  {
+   "name": "Turkish Grand Prix",
+   "circuit": "Istanbul Park",
+   "date": "2027-10-03"
+  },
+  {
+   "name": "Singapore Grand Prix",
+   "circuit": "Marina Bay Street Circuit",
+   "date": "2027-10-10"
+  },
+  {
+   "name": "United States Grand Prix",
+   "circuit": "Circuit of the Americas, Austin",
+   "date": "2027-10-24"
+  },
+  {
+   "name": "Mexico City Grand Prix",
+   "circuit": "Autodromo Hermanos Rodriguez",
+   "date": "2027-10-31"
+  },
+  {
+   "name": "Sao Paulo Grand Prix",
+   "circuit": "Interlagos, Sao Paulo",
+   "date": "2027-11-07"
+  },
+  {
+   "name": "Las Vegas Grand Prix",
+   "circuit": "Las Vegas Strip Circuit",
+   "date": "2027-11-20"
+  },
+  {
+   "name": "Qatar Grand Prix",
+   "circuit": "Lusail International Circuit",
+   "date": "2027-12-05"
+  },
+  {
+   "name": "Abu Dhabi Grand Prix",
+   "circuit": "Yas Marina Circuit",
+   "date": "2027-12-12"
+  }
+ ],
+ "matches": [
+  {
+   "date": "2027-01-03",
+   "home": "Espanyol",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-01-03",
+   "home": "real-madrid",
+   "away": "Getafe",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-01-10",
+   "home": "Osasuna",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-01-10",
+   "home": "real-madrid",
+   "away": "Levante",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-01-17",
+   "home": "Málaga",
+   "away": "real-madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-01-17",
+   "home": "barcelona",
+   "away": "Elche",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-01-24",
+   "home": "Alavés",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-01-24",
+   "home": "real-madrid",
+   "away": "Real Betis",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-01-31",
+   "home": "Rayo Vallecano",
+   "away": "real-madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-01-31",
+   "home": "barcelona",
+   "away": "Valencia",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-02-07",
+   "home": "Real Sociedad",
+   "away": "real-madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-02-07",
+   "home": "barcelona",
+   "away": "Atlético Madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-02-14",
+   "home": "Villarreal",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-02-14",
+   "home": "real-madrid",
+   "away": "Athletic Club",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-02-21",
+   "home": "Sevilla",
+   "away": "real-madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-02-21",
+   "home": "barcelona",
+   "away": "Levante",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-02-28",
+   "home": "Athletic Club",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-02-28",
+   "home": "real-madrid",
+   "away": "Valencia",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-03-07",
+   "home": "Villarreal",
+   "away": "real-madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-03-07",
+   "home": "barcelona",
+   "away": "Real Betis",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-03-14",
+   "home": "barcelona",
+   "away": "Alavés",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-03-14",
+   "home": "real-madrid",
+   "away": "Espanyol",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-03-21",
+   "home": "Celta Vigo",
+   "away": "real-madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-03-21",
+   "home": "Rayo Vallecano",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-04-04",
+   "home": "barcelona",
+   "away": "Sevilla",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-04-04",
+   "home": "real-madrid",
+   "away": "Atlético Madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-04-11",
+   "home": "Osasuna",
+   "away": "real-madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-04-11",
+   "home": "Racing Santander",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-04-18",
+   "home": "Getafe",
+   "away": "real-madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-04-18",
+   "home": "barcelona",
+   "away": "Espanyol",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-04-21",
+   "home": "Celta Vigo",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-04-21",
+   "home": "real-madrid",
+   "away": "Elche",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-05-02",
+   "home": "Levante",
+   "away": "real-madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-05-02",
+   "home": "barcelona",
+   "away": "Osasuna",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-05-09",
+   "home": "real-madrid",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-05-16",
+   "home": "Real Sociedad",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-05-16",
+   "home": "real-madrid",
+   "away": "Racing Santander",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-05-23",
+   "home": "Alavés",
+   "away": "real-madrid",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-05-23",
+   "home": "barcelona",
+   "away": "Málaga",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-05-30",
+   "home": "Getafe",
+   "away": "barcelona",
+   "comp": "La Liga"
+  },
+  {
+   "date": "2027-05-30",
+   "home": "real-madrid",
+   "away": "Deportivo La Coruña",
+   "comp": "La Liga"
+  }
+ ]
+}
