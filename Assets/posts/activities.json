@@ -20,6 +20,56 @@
     "machine",
     "bolt"
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Advanced Electrical Machines Exam",
+   "time": "9:00 AM – 12:00 PM",
+   "deadline": "2026-12-28T09:00:00",
+   "exam": true,
+   "icons": [
+    "machine"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Power Engineering Exam",
+   "time": "9:00 AM – 12:00 PM",
+   "deadline": "2026-12-31T09:00:00",
+   "exam": true,
+   "icons": [
+    "power"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "title": "Probability Methods Exam",
+   "time": "12:00 PM – 3:00 PM",
+   "deadline": "2027-01-05T12:00:00",
+   "exam": true,
+   "icons": [
+    "prob"
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "title": "Electromagnetic Fields Exam",
+   "time": "9:00 AM – 12:00 PM",
+   "deadline": "2027-01-11T09:00:00",
+   "exam": true,
+   "icons": [
+    "em"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "title": "Digital System Design Exam",
+   "time": "9:00 AM – 12:00 PM",
+   "deadline": "2027-01-14T09:00:00",
+   "exam": true,
+   "icons": [
+    "digital"
+   ]
   }
  ]
 }
