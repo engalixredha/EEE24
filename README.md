@@ -55,7 +55,7 @@ Most changes need no code. Edit the JSON file, add the images or PDFs it points 
 | News board | `Assets/posts/news.json` |
 | Student details, trips, student reports | the labelled data sections inside `index.html` |
 
-**Books.** Each entry in `books_info.json` needs a `file` (the PDF name) and a `title`. The `author`, `course`, `pages`, `tags` and similar fields are optional. Every book is shown as published by **Sura Ghaith**. Cover and spine images must be named exactly like the PDF (without `.pdf`).
+**Books.** Each entry in `books_info.json` needs a `file` (the PDF name) and a `title`. The `author`, `course`, `pages`, `tags` and similar fields are optional. The publisher shown is the book's `student` field (a name from the student list), or **Sura Ghaith** if it is left out. Cover and spine images must be named exactly like the PDF (without `.pdf`).
 
 **Trips.** Put a trip's photos in its own folder under `Assets/posts/`, as in `airport/`.
 

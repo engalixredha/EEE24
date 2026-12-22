@@ -1426,7 +1426,7 @@ list.forEach(b=>{const t=String(b.title||"").trim()||String(b.file||"").replace(
 const o={},put=(k,v)=>{if(v!==undefined&&v!==null&&v!=="")o[k]=v};
 put("author",b.author||(Array.isArray(b.authors)?b.authors.join(", "):""));
 put("subject",b.subject);put("course",b.course||b.subject);
-put("student","SURA GHAITH");put("difficulty",b.difficulty);put("level",b.level);put("pages",b.pages);
+put("student",b.student||"SURA GHAITH");put("difficulty",b.difficulty);put("level",b.level);put("pages",b.pages);
 put("size",b.size||(b.size_mb?b.size_mb+" MB":""));
 put("abs",b.abs||(b.key_topics?"Key topics: "+b.key_topics+".":""));
 put("tags",b.tags);put("trim",b.trim);
