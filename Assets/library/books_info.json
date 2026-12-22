@@ -270,6 +270,31 @@
         "Fourier series",
         "PDEs"
       ]
+    },
+    {
+      "file": "Introduction_to_Probability.pdf",
+      "title": "Introduction to Probability",
+      "authors": [
+        "Charles M. Grinstead",
+        "J. Laurie Snell"
+      ],
+      "author": "Charles M. Grinstead & J. Laurie Snell",
+      "student": "ALI REDHA ADNAN",
+      "edition": "2nd",
+      "subject": "Probability",
+      "pages": 508,
+      "size_mb": 3.2,
+      "key_topics": "Discrete and continuous probability, combinatorics, conditional probability, distributions, expected value and variance, law of large numbers, central limit theorem, generating functions, Markov chains, random walks",
+      "original_filename": "IntroductionToProbability.pdf",
+      "notes": "Free under the GNU Free Documentation License. GNU version dated 4 July 2006.",
+      "course": "Probability",
+      "tags": [
+        "Combinatorics",
+        "conditional probability",
+        "distributions",
+        "expected value",
+        "central limit theorem"
+      ]
     }
   ]
 }
