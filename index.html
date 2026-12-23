@@ -250,8 +250,11 @@ footer{text-align:center;padding:64px 20px calc(32px + env(safe-area-inset-botto
 /* no tap box on click or touch; keyboard users still get a focus outline */
 *{-webkit-tap-highlight-color:transparent}:focus:not(:focus-visible){outline:none}
 button,.card,#menu,.mini{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+/* Grand Tourbillon lettering: subset of Cardo, SIL Open Font License */
+@font-face{font-family:LuxeSerif;font-style:normal;src:url(data:font/woff;base64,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) format('woff')}
+@font-face{font-family:LuxeSerif;font-style:italic;src:url(data:font/woff;base64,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) format('woff')}
 #clockfs{position:fixed;inset:0;z-index:70;display:grid;place-items:center;cursor:zoom-out;background:radial-gradient(120% 60% at 50% 0,#0a2f8f,#001548 55%,#000d30)}#clockfs svg{width:min(94vw,94svh);height:auto}
-#watches{width:min(84vw,340px)}#wtrack{display:flex;align-items:center;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding-bottom:20px;margin-bottom:-20px}#wtrack::-webkit-scrollbar{display:none}#wtrack>svg{flex:none;width:100%;height:auto;scroll-snap-align:center;scroll-snap-stop:always;cursor:zoom-in;filter:drop-shadow(0 8px 6px #0007)}#clockfs>svg{filter:drop-shadow(0 14px 22px #0008)}#wdots{position:relative;display:flex;justify-content:center;margin-top:8px}#wdots button{width:24px;height:24px;border:0;padding:0;background:radial-gradient(circle,#ffffff55 3.5px,#0000 4.5px);cursor:pointer}#wdots button[aria-current=true]{background:radial-gradient(circle,#fff 5px,#0000 6px)}#today{margin-bottom:12px;font-variant-numeric:tabular-nums}
+#watches{width:min(84vw,340px)}#wtrack{display:flex;align-items:center;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding-bottom:20px;margin-bottom:-20px}#wtrack::-webkit-scrollbar{display:none}#wtrack>svg,#wtrack>canvas,#wtrack>.hole{flex:none;width:100%;height:auto;scroll-snap-align:center;scroll-snap-stop:always;cursor:zoom-in}#wtrack>svg{filter:drop-shadow(0 8px 6px #0007)}#tourbillon{aspect-ratio:1000/1040}#clockfs>canvas{width:min(100vw,71.4vh);width:min(100vw,71.4svh);height:auto;aspect-ratio:1000/1400;touch-action:none}#clockfs>svg{filter:drop-shadow(0 14px 22px #0008)}#wdots{position:relative;display:flex;flex-wrap:wrap;justify-content:center;width:max-content;max-width:min(100%,216px);margin:8px auto 0}#wdots button{width:24px;height:24px;border:0;padding:0;background:radial-gradient(circle,#ffffff55 3.5px,#0000 4.5px);cursor:pointer}#wdots button[aria-current=true]{background:radial-gradient(circle,#fff 5px,#0000 6px)}#today{margin-bottom:12px;font-variant-numeric:tabular-nums}
 #cal{width:min(100%,360px);background:#fff;color:var(--n);border-radius:12px;padding:16px}.calhead{display:flex;justify-content:space-between;align-items:center}.calhead button{width:36px;height:36px;border:0;border-radius:50%;background:var(--n);color:#fff;font-size:1.4rem;line-height:1;cursor:pointer}
 #days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:12px;font-size:.9rem}#days small{text-align:center;color:#56617f}
 #keys{list-style:none;padding:0;margin-top:12px;text-align:left;font-size:.85rem}#keys b{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px}
@@ -2478,7 +2481,679 @@ $("crest").querySelectorAll("[style]").forEach(e=>e.removeAttribute("style"));
 let sweeping=0;
 function sweep(){const n=new Date,a=(n.getSeconds()+n.getMilliseconds()/1000)*6;$("ss").setAttribute("transform",`rotate(${a} 100 100)`);$("sub").setAttribute("transform",`rotate(${a} 136 100)`);sweeping=requestAnimationFrame(sweep)}
 new IntersectionObserver(([e])=>{cancelAnimationFrame(sweeping);if(e.isIntersecting)sweep()}).observe($("clock"));
-// watches: the chronograph plus 13 faces to swipe through (or tap a dot); tap a watch for full screen, tap again or Escape to close
+/* Grand Tourbillon: a WebGL watch. Fixed parts are built once as surface data, then re-lit as the light moves. */
+/* EEE28 Grand Tourbillon. The watch is lit per pixel: the fixed parts are built once as surface
+   data (colour, slope, polish, brushing direction), then re-lit every frame as the light moves.
+   Logical drawing space 1000 x 1400, dial centre (500,700), y down. */
+function Luxe(canvas, crestSVG) {
+"use strict";
+const VIEWS = { card: { y0: 180, h: 1040, fade: [455, 512] }, full: { y0: 0, h: 1400, fade: [600, 696] } };
+let view = VIEWS.card;
+const gl = canvas.getContext("webgl2", { premultipliedAlpha: true, antialias: false });
+if (!gl) return null;
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const THEMES = {
+  midnight: { dial: [22, 42, 92], dm: .72, fume: .72, print: [236, 208, 190], metal: [.93, .62, .50], hand: [.95, .66, .53], strap: [20, 29, 54], stitch: [84, 96, 132] },
+  ivory:    { dial: [236, 229, 212], dm: .10, fume: .10, print: [50, 38, 30], metal: [.95, .71, .34], hand: [.055, .11, .40], strap: [116, 62, 30], stitch: [226, 201, 166] },
+  onyx:     { dial: [20, 21, 25], dm: .62, fume: .35, print: [220, 220, 224], metal: [.74, .72, .70], hand: [.80, .79, .77], strap: [22, 22, 24], stitch: [88, 88, 96] }
+};
+let theme = THEMES.midnight;
+
+const HEAD = `#version 300 es
+precision highp float; precision highp int;
+uniform vec2 uRes; uniform float uK, uY0;
+const float PI = 3.14159265, TAU = 6.2831853;
+vec2 logical() { return vec2(gl_FragCoord.x, uRes.y - gl_FragCoord.y) / uK + vec2(0, uY0); }
+float cov(float d) { return clamp(.5 - d * uK, 0., 1.); }
+vec3 lin(vec3 c) { return pow(c, vec3(2.2)); }
+float hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+float noise(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);
+  return mix(mix(hash(i), hash(i + vec2(1, 0)), f.x), mix(hash(i + vec2(0, 1)), hash(i + 1.), f.x), f.y); }
+float sdSeg(vec2 p, vec2 a, vec2 b) { vec2 w = p - a, e = b - a; return length(w - e * clamp(dot(w, e) / dot(e, e), 0., 1.)); }
+vec2 cw(float a) { return vec2(sin(a), -cos(a)); }                 // direction at clock angle a
+vec2 unrot(vec2 q, float a) { float c = cos(a), s = sin(a); return vec2(c * q.x + s * q.y, -s * q.x + c * q.y); }
+`;
+
+/* one studio environment shared by everything that reflects */
+const SHADE = `
+uniform vec2 uLight;
+float box(vec3 r, vec3 d, vec2 half_, float soft) {
+  d = normalize(d); vec3 a = normalize(cross(vec3(0, 1, 0), d)), b = cross(d, a);
+  if (dot(r, d) <= 0.) return 0.;
+  return smoothstep(half_.x + soft, half_.x - soft, abs(dot(r, a))) * smoothstep(half_.y + soft, half_.y - soft, abs(dot(r, b)));
+}
+vec3 studio(vec3 r, float rough) {
+  r = normalize(vec3(r.xy + uLight * .45, r.z));
+  float up = -r.y, soft = .04 + rough * .55, sharp = 1. - rough;
+  vec3 c = mix(vec3(.050, .045, .045), vec3(.50, .52, .57), smoothstep(-.75, .95, up));
+  c *= 1. - .80 * sharp * exp(-pow((up + .10) / .16, 2.));          // dark horizon gives polished metal its snap
+  c += vec3(2.9, 2.75, 2.55) * box(r, vec3(-.55, -.62, .56), vec2(.36, .22), soft);
+  c += vec3(1.25, 1.36, 1.6) * box(r, vec3(.86, -.12, .50), vec2(.09, .55), soft);
+  c += vec3(.85, .66, .50) * box(r, vec3(.20, .88, .43), vec2(.45, .10), soft);
+  c += vec3(.55) * box(r, vec3(-.93, .18, .32), vec2(.06, .40), soft);
+  return c;
+}
+vec3 shade(vec3 alb, vec3 n, float rough, float metal, vec2 t, float an, vec2 p) {
+  vec3 V = normalize(vec3(-p * .00042, 1.));
+  vec3 L = normalize(vec3(vec2(-.50, -.62) + uLight * .9 - p * .0004, .62));
+  vec3 H = normalize(L + V), R = reflect(-V, n);
+  vec3 env = studio(R, rough), F0 = mix(vec3(.045), alb, metal);
+  float ndl = max(dot(n, L), 0.);
+  vec3 c = alb * (1. - metal) * (.30 + .86 * ndl);
+  float iso = pow(max(dot(n, H), 0.), mix(520., 10., rough)) * mix(2.6, .18, rough);
+  vec3 refl = env + iso;
+  if (an > .001) {                                                  // brushed and sunburst surfaces
+    vec3 T = vec3(t, 0.); T = normalize(T - n * dot(n, T) + vec3(1e-5));
+    float th = dot(T, H), s = sqrt(max(0., 1. - th * th));
+    float th2 = dot(T, normalize(vec3(.55, .35, .76) + V)), s2 = sqrt(max(0., 1. - th2 * th2));
+    vec3 a = vec3(.20) + pow(s, 26.) * vec3(1.5, 1.45, 1.4) + pow(s2, 60.) * vec3(.35, .40, .55) + .18 * env;
+    refl = mix(refl, a, an);
+  }
+  return c + F0 * refl;
+}
+vec3 finish(vec3 c) { c *= .98; c = clamp(c * (2.51 * c + .03) / (c * (2.43 * c + .59) + .14), 0., 1.); return pow(c, vec3(1. / 2.2)); }
+`;
+
+const VS_FULL = `#version 300 es
+void main() { vec2 p = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2); gl_Position = vec4(p * 2. - 1., 0, 1); }`;
+
+/* ------------------------------------------------------------------ fixed parts */
+const FS_BUILD = HEAD + `
+uniform sampler2D uDecal;
+uniform vec3 uDial, uPrint, uMetal, uHandM, uStrap, uStitch;
+uniform float uDialM, uFume, uPhase, uPct, uLogH;
+uniform vec2 uFade;
+layout(location=0) out vec4 o0; layout(location=1) out vec4 o1; layout(location=2) out vec4 o2;
+struct M { vec3 a; vec3 n; float r; float m; vec2 t; float an; float ao; };
+M g; float gc;
+M mat(vec3 a, vec3 n, float r, float m) { return M(a, n, r, m, vec2(1, 0), 0., 1.); }
+void put(M s, float k) {
+  if (k <= 0.) return;
+  float na = k + gc * (1. - k), w = k / max(na, 1e-4);
+  g.a = mix(g.a, s.a, w); g.n = mix(g.n, s.n, w); g.r = mix(g.r, s.r, w); g.m = mix(g.m, s.m, w);
+  g.t = mix(g.t, s.t, w); g.an = mix(g.an, s.an, w); g.ao = mix(g.ao, s.ao, w); gc = na;
+}
+vec3 tilt(vec2 dir, float a) { return vec3(dir * sin(a), cos(a)); }
+
+/* alligator leather */
+vec3 scales(vec2 p) {
+  float ax = abs(p.x), u = sign(p.x) * (ax < 90. ? ax / 90. : 1. + (ax - 90.) / 33.);
+  vec2 q = vec2(u, p.y / 40. + (ax < 90. ? step(0., p.x) * .5 : 0.)), i = floor(q), f = fract(q);
+  float d1 = 9., d2 = 9., id = 0.;
+  for (int y = -1; y <= 1; y++) for (int x = -1; x <= 1; x++) {
+    vec2 c = vec2(x, y), j = vec2(hash(i + c), hash(i + c + 17.3)), r = c + .27 + .46 * j - f;
+    float d = max(abs(r.x), abs(r.y)) * .65 + length(r) * .35;
+    if (d < d1) { d2 = d1; d1 = d; id = j.x; } else if (d < d2) d2 = d;
+  }
+  float e = d2 - d1;
+  return vec3(sqrt(smoothstep(0., .22, e)), id, e);
+}
+float strapHalf(float ay) { return mix(208., 186., smoothstep(470., 700., ay)); }
+
+float sdLug(vec2 q) {
+  vec2 v[6] = vec2[6](vec2(212, 300), vec2(312, 288), vec2(284, 402), vec2(253, 484), vec2(227, 488), vec2(216, 420));
+  float d = dot(q - v[0], q - v[0]), s = 1.;
+  for (int i = 0, j = 5; i < 6; j = i, i++) {
+    vec2 e = v[j] - v[i], w = q - v[i], b = w - e * clamp(dot(w, e) / dot(e, e), 0., 1.);
+    d = min(d, dot(b, b));
+    bvec3 c = bvec3(q.y >= v[i].y, q.y < v[j].y, e.x * w.y > e.y * w.x);
+    if (all(c) || all(not(c))) s = -s;
+  }
+  return s * sqrt(d) - 8.;
+}
+float sdCrown(vec2 p) { vec2 d = abs(p - vec2(449, 0)) - vec2(26, 40); return length(max(d, 0.)) + min(max(d.x, d.y), 0.) - 5.; }
+
+float gear(vec2 q, float ro, float teeth, float spokes, float hub) {
+  float r = length(q), a = atan(q.y, q.x);
+  float tooth = ro - 2.6 + 2.6 * smoothstep(-.35, .35, cos(a * teeth));
+  float rim = max(r - tooth, ro - 11. - r);
+  float sa = abs(mod(a + PI / spokes, TAU / spokes) - PI / spokes);
+  float spoke = max(abs(sin(sa)) * r - 3.6, r - ro + 8.);
+  return min(min(rim, spoke), r - hub);
+}
+vec3 bevelN(vec2 q, float d, float w, float k) { float s = clamp(1. + d / w, 0., 1.); return normalize(vec3(normalize(q + 1e-4) * s * k, 1)); }
+
+void screw(vec2 q, float r, float a) {                              // blued steel screw
+  float d = length(q) - r;
+  put(M(g.a, g.n, g.r, g.m, g.t, g.an, .35), cov(d - 3.));
+  put(mat(vec3(.05, .09, .33), bevelN(q, d, r * .8, 1.1), .10, 1.), cov(d));
+  put(M(vec3(.01, .015, .06), vec3(0, 0, 1), .4, 1., vec2(1, 0), 0., .7), cov(max(abs(unrot(q, a).y) - r * .16, d + 1.)));
+}
+void jewel(vec2 q, float r) {                                       // ruby in a polished chaton
+  float d = length(q) - r;
+  put(M(g.a, g.n, g.r, g.m, g.t, g.an, .4), cov(d - r * .95));
+  put(mat(uMetal, tilt(normalize(q + 1e-4), clamp((length(q) - r * 1.35) / (r * .45), -1., 1.) * .9), .08, 1.), cov(d - r * .8));
+  put(mat(lin(vec3(.62, .02, .16)), normalize(vec3(q / r * .9, .6)), .03, .75), cov(d));
+}
+
+void main() {
+  vec2 p = logical() - vec2(500, 700), ap = abs(p);
+  float r = length(p), px = 1. / uK; vec2 u = p / max(r, .001);
+  g = M(vec3(0), vec3(0, 0, 1), 1., 0., vec2(1, 0), 0., 0.); gc = 0.;
+
+  /* soft shadow the watch casts on the page */
+  vec2 sp = p - vec2(10, 34);
+  float ds = min(length(sp) - 430., max(abs(sp.x) - strapHalf(abs(sp.y)), abs(sp.y) - 640.));
+  float drop = .62 * smoothstep(52., -30., ds) * smoothstep(uFade.y + 4., uFade.x - 40., ap.y);
+
+  /* strap */
+  float hw = strapHalf(ap.y);
+  float dS = max(ap.x - hw, 330. - ap.y);
+  if (dS < px) {
+    vec3 s0 = scales(p), sx = scales(p + vec2(1.6, 0)), sy = scales(p + vec2(0, 1.6));
+    vec2 grad = vec2(sx.x - s0.x, sy.x - s0.x) / 1.6;
+    float edge = pow(ap.x / hw, 7.);
+    vec3 n = normalize(vec3(-grad * 3.6 + vec2(sign(p.x) * edge * 2.1, 0) + (noise(p * .55) - .5) * .10, 1));
+    M s = mat(lin(uStrap) * (.90 + .16 * s0.y) * (.82 + .18 * s0.x), n, .46, 0.);
+    s.ao = mix(.55, 1., s0.x) * (1. - .45 * edge) * mix(.28, 1., smoothstep(420., 535., r));
+    float xs = ap.x - (hw - 17.);
+    s.ao *= 1. - .45 * exp(-xs * xs / 14.);
+    float fade = smoothstep(uFade.y, uFade.x, ap.y);
+    put(s, cov(dS) * fade);
+    vec2 sq = vec2(xs, mod(p.y, 23.) - 11.5);
+    float dt = sdSeg(sq, vec2(-1.4, -6.5), vec2(1.4, 6.5)) - 2.3;
+    M th = mat(lin(uStitch), bevelN(sq * vec2(1, .2), dt, 2.3, 1.2), .6, 0.); th.ao = s.ao < .3 ? .3 : .92;
+    put(th, cov(dt) * fade);
+  }
+
+  /* crown with its sapphire */
+  float dC = sdCrown(p);
+  if (dC < 1.) {
+    float fl = p.x < 468. ? sin(p.y * .52) : 0.;
+    vec3 n = normalize(vec3((p.x - 449.) / 90., p.y / 52. + fl * .75, .75));
+    M c = mat(uMetal, n, .12, 1.); c.ao = mix(.55, 1., smoothstep(428., 448., p.x)) * (p.x < 468. ? .82 + .18 * abs(cos(p.y * .52)) : 1.);
+    put(c, cov(dC));
+  }
+  vec2 cab = (p - vec2(478, 0)) / vec2(16, 23);
+  float dK = (length(cab) - 1.) * 16.;
+  if (dK < 1.) put(mat(lin(vec3(.05, .13, .55)), normalize(vec3(cab * .95, .45)), .02, .8), cov(dK) * step(474., p.x));
+
+  /* lugs */
+  float dL = sdLug(ap);
+  if (dL < 6.) {
+    float e = 1.2;
+    vec2 gr = normalize(vec2(sdLug(ap + vec2(e, 0)) - sdLug(ap - vec2(e, 0)), sdLug(ap + vec2(0, e)) - sdLug(ap - vec2(0, e))) + 1e-5) * sign(p);
+    put(M(g.a, g.n, g.r, g.m, g.t, g.an, g.ao * .45), smoothstep(9., -1., dL) * .7 * cov(ap.x - strapHalf(ap.y)));
+    M l;
+    if (dL > -17.) { float e_ = clamp(1. + dL / 17., 0., 1.); l = mat(uMetal, tilt(gr, .10 + 1.30 * e_ * e_), .07, 1.); }
+    else { l = mat(uMetal, normalize(vec3(sign(p.x) * .12, sign(p.y) * (.08 + .85 * smoothstep(400., 525., ap.y)), 1)), .30, 1.); l.t = vec2(0, 1); l.an = .85; l.a *= .9 + .2 * noise(vec2(p.x * 1.7, p.y * .05)); }
+    put(l, cov(dL));
+  }
+
+  /* case, stepped bezel and flange */
+  if (r < 431.) {
+    vec2 tg = vec2(-u.y, u.x); M c;
+    if (r > 413.) c = mat(uMetal, tilt(u, mix(.30, 1.38, (r - 413.) / 17.)), .07, 1.);
+    else if (r > 404.) { c = mat(uMetal, vec3(0, 0, 1), .32, 1.); c.t = tg; c.an = 1.; c.a *= .86 + .28 * noise(vec2(r * 1.9, atan(p.y, p.x) * 3.)); }
+    else if (r > 377.) c = mat(uMetal, tilt(u, mix(-.95, .92, (r - 377.) / 27.)), .045, 1.);
+    else if (r > 371.) { c = mat(uMetal, tilt(u, .9), .12, 1.); c.ao = .55; }
+    else { c = mat(uMetal, tilt(u, -.66), .2, 1.); c.t = tg; c.an = .45; c.ao = .9; }
+    float line = min(min(abs(r - 413.), abs(r - 404.)), min(abs(r - 377.), abs(r - 371.)));
+    c.ao *= mix(.5, 1., smoothstep(0., 1.6, line));
+    put(c, cov(r - 430.));
+  }
+
+  if (r < 361.) {
+    float clock = atan(p.x, -p.y);
+    vec3 dial = lin(uDial) * (1. - uFume * smoothstep(150., 372., r));
+    float streak = noise(vec2(atan(p.y, p.x) * 190., 3.)) - .5 + (noise(vec2(atan(p.y, p.x) * 47., 9.)) - .5) * .7;
+    M d = mat(dial * (1. + streak * mix(.05, .20, uDialM) + (hash(floor(p * uK)) - .5) * .05), vec3(0, 0, 1), .30, uDialM);
+    d.t = u; d.an = mix(.15, 1., uDialM);
+    d.ao = mix(1., .48, smoothstep(344., 361., r) * (.65 + .35 * clamp(-u.y, 0., 1.)));
+    put(d, cov(r - 360.));
+
+    /* hobnail guilloche in the centre, framed by a polished ring */
+    if (r < 272.) {
+      mat2 rm = mat2(.7071, .7071, -.7071, .7071);
+      vec2 q = fract(rm * p / 9.5) - .5, f = abs(q);
+      vec2 n2 = f.x > f.y ? vec2(sign(q.x), 0) : vec2(0, sign(q.y));
+      M h = mat(dial * 1.02, normalize(vec3((n2 * rm) * .25, 1)), .26, uDialM);
+      h.ao = mix(.66, 1., smoothstep(0., .14, .5 - max(f.x, f.y)));
+      put(h, cov(r - 268.));
+    }
+    float ring = abs(r - 271.) - 4.2;
+    if (ring < 4.) { put(M(g.a, g.n, g.r, g.m, g.t, g.an, g.ao * .55), cov(ring - 2.5) * .8); put(mat(uMetal, tilt(u, clamp((r - 271.) / 4.2, -1., 1.) * .95), .07, 1.), cov(ring)); }
+
+    /* minute track */
+    float mk = floor(clock / (TAU / 60.) + .5), da = abs(clock - mk * TAU / 60.) * r;
+    float tick = max(da - (mod(mk, 5.) == 0. ? 1.7 : .75), abs(r - 349.) - 5.);
+    float circ = min(abs(r - 356.5) - .55, abs(r - 341.) - .45);
+    put(mat(lin(uPrint), vec3(0, 0, 1), .5, .15), cov(min(tick, circ)));
+
+    /* applied faceted indices */
+    float hr = floor(clock / (TAU / 12.) + .5), ia = hr * TAU / 12.;
+    if (abs(hr) != 6.) {
+      vec2 dir = cw(ia), side = vec2(-dir.y, dir.x);
+      for (int pass = 0; pass < 2; pass++) {
+        vec2 q = p - (pass == 0 ? vec2(4.5, 7.) : vec2(0));
+        float al = dot(q, dir) - 309., ac = dot(q, side);
+        if (hr == 0.) ac = (abs(ac) - 9.5) * sign(ac + .001);
+        float w = hr == 0. ? 6. : 7.2, len = 25.;
+        float di = max(max(abs(ac) - w, abs(al) - len), (abs(ac) + abs(al) - len - w + 4.) * .7071);
+        if (pass == 0) put(M(g.a, g.n, g.r, g.m, g.t, g.an, g.ao * .34), cov(di - 3.) * .55 * step(-5., -di));
+        else {
+          vec2 nd = (w - abs(ac)) < (len - abs(al)) ? side * sign(ac) : dir * sign(al);
+          put(mat(uMetal, tilt(nd, .66), .06, 1.), cov(di));
+        }
+      }
+    }
+
+    /* the two counters */
+    for (int s = 0; s < 2; s++) {
+      vec2 q = p - vec2(s == 0 ? -182. : 182., -6.);
+      float rq = length(q); if (rq > 80.) continue;
+      vec2 uq = q / max(rq, .001);
+      put(M(g.a, g.n, g.r, g.m, g.t, g.an, g.ao * .5), cov(length(q - vec2(2, 4)) - 71.) * step(70., rq));
+      M z = mat(dial * (uDialM > .3 ? .70 : .94), normalize(vec3(uq * sin(rq * 1.55) * .24, 1)), .26, uDialM);
+      z.t = vec2(-uq.y, uq.x); z.an = mix(.25, .8, uDialM); z.ao = mix(1., .55, smoothstep(52., 66., rq));
+      put(z, cov(rq - 66.));
+      put(mat(uMetal, tilt(uq, clamp((rq - 66.) / 4.5, -1., 1.) * .95), .07, 1.), cov(abs(rq - 66.) - 4.5));
+      float a = atan(q.x, -q.y);
+      if (s == 0) {                                                 // degree completed, 2024 to 2028
+        float lim = 2.269, step_ = lim * 2. / 20., k = clamp(floor((a + lim) / step_ + .5), 0., 20.), ta = -lim + k * step_;
+        float tk = max(abs(a - ta) * rq - (mod(k, 5.) == 0. ? 1.3 : .6), abs(rq - 48.) - (mod(k, 5.) == 0. ? 5. : 3.));
+        put(mat(lin(uPrint), vec3(0, 0, 1), .5, .15), cov(tk));
+        float end = -lim + 2. * lim * uPct;
+        float arc = max(abs(rq - 57.) - 1.8, max(-lim - a, a - end) * rq);
+        put(mat(uMetal, tilt(uq, clamp((rq - 57.) / 1.8, -1., 1.) * .8), .1, 1.), cov(arc));
+        for (int pass = 0; pass < 2; pass++) {
+          vec2 h = unrot(q - (pass == 0 ? vec2(4, 6) : vec2(0)), end);
+          float t = clamp((h.y + 49.) / 61., 0., 1.);
+          float dh = max(abs(h.x) - mix(.4, 4.6, t), max(-49. - h.y, h.y - 12.));
+          if (pass == 0) put(M(g.a, g.n, g.r, g.m, g.t, g.an, g.ao * .4), cov(dh - 1.5) * .6);
+          else put(mat(uHandM, normalize(vec3(unrot(vec2(sign(h.x), 0), -end) * .55, 1)), .07, 1.), cov(dh));
+        }
+        screw(q, 6.5, .7);
+      } else {                                                      // moon phase
+        vec2 mq = q - vec2(0, -2);
+        float ap_ = max(max(length(mq) - 45., mq.y - 20.), max(22.5 - length(mq - vec2(-22.5, 20)), 22.5 - length(mq - vec2(22.5, 20))));
+        if (ap_ < 4.) {
+          M sky = mat(lin(vec3(.035, .075, .27)) * (.75 + .5 * noise(mq * .09)), vec3(0, 0, 1), .10, .35);
+          put(sky, cov(ap_));
+          vec2 st[7] = vec2[7](vec2(-29, -14), vec2(-12, -33), vec2(17, -31), vec2(32, -12), vec2(4, -37), vec2(-33, 3), vec2(34, 6));
+          for (int i = 0; i < 7; i++) {
+            vec2 sq = abs(mq - st[i]); float sz = i % 3 == 0 ? 4.6 : 3.0;
+            float ds_ = pow(sqrt(sq.x) + sqrt(sq.y), 2.) - sz;
+            put(mat(lin(vec3(.95, .80, .48)), vec3(0, 0, 1), .25, 1.), cov(ds_) * cov(ap_));
+          }
+          float ma = (uPhase - .5) * PI;
+          vec2 mc = mq - (vec2(0, 20) + 30. * cw(ma));
+          float dm_ = length(mc) - 18.5;
+          float crater = noise(mc * .17 + 7.) * .6 + noise(mc * .42) * .4;
+          M moon = mat(lin(vec3(.93, .84, .62)) * (.58 + .66 * crater), normalize(vec3(mc / 24., 1)), .34, .75);
+          put(moon, cov(dm_) * cov(ap_));
+          put(M(g.a, g.n, g.r, g.m, g.t, g.an, g.ao * .45), cov(ap_) * smoothstep(-9., 0., ap_) * .8);
+          put(mat(uMetal, bevelN(vec2(0, -1), -1., 2., 0.), .1, 1.), cov(abs(ap_) - 1.6));
+        }
+      }
+    }
+  }
+
+  /* tourbillon opening */
+  vec2 q = p - vec2(0, 178); float rq = length(q);
+  if (rq < 146.) {
+    vec2 uq = q / max(rq, .001);
+    put(M(g.a, g.n, g.r, g.m, g.t, g.an, g.ao * .5), cov(length(q - vec2(3, 6)) - 143.) * step(138., rq));
+    if (rq < 125.) {
+      vec2 sd_ = vec2(.5, .866); float f = fract(dot(q, sd_) / 25.) - .5;
+      M pl = mat(vec3(.145, .142, .14) * (.9 + .2 * noise(vec2(dot(q, sd_) * 2.2, dot(q, vec2(-.866, .5)) * .06))), normalize(vec3(sd_ * f * 1.1, 1)), .27, 1.);
+      pl.t = vec2(.866, -.5); pl.an = .35; pl.ao = mix(1., .30, smoothstep(70., 125., rq));
+      put(pl, cov(rq - 124.));
+      vec2 w1 = q - vec2(-66, 52), w2 = q - vec2(72, -46);
+      float g1 = gear(w1, 62., 56., 5., 11.), g2 = gear(w2, 44., 40., 4., 9.);
+      put(M(g.a, g.n, g.r, g.m, g.t, g.an, g.ao * .45), cov(gear(w1 - vec2(5, 8), 62., 56., 5., 11.)) * .8);
+      M a1 = mat(vec3(.86, .60, .26), bevelN(w1, g1, 3., .6), .20, 1.); a1.t = vec2(-w1.y, w1.x) / max(length(w1), 1.); a1.an = .5; a1.ao = .8; put(a1, cov(g1) * cov(rq - 124.));
+      put(M(g.a, g.n, g.r, g.m, g.t, g.an, g.ao * .45), cov(gear(w2 - vec2(5, 8), 44., 40., 4., 9.)) * .8);
+      M a2 = mat(vec3(.62, .61, .60), bevelN(w2, g2, 3., .6), .22, 1.); a2.t = vec2(-w2.y, w2.x) / max(length(w2), 1.); a2.an = .5; a2.ao = .8; put(a2, cov(g2) * cov(rq - 124.));
+      jewel(w1, 7.); jewel(w2, 6.); jewel(q - vec2(62, 70), 6.5);
+      screw(q - vec2(-74, -52), 7.5, .5); screw(q - vec2(84, 40), 6.5, 2.1); screw(q - vec2(-22, 96), 6.5, 1.2);
+      float fx = gear(q, 92., 96., 3., 0.);                          // fixed wheel under the cage
+      float fr = max(fx, 83. - rq);
+      put(mat(vec3(.80, .56, .25), bevelN(q, fr, 2.5, .5), .2, 1.), cov(fr));
+      /* seconds flange */
+      M fl = mat(lin(uDial) * (uDialM > .3 ? .5 : .92), tilt(uq, -.22), .4, uDialM * .6); fl.ao = .95;
+      put(fl, cov(max(106. - rq, rq - 124.)));
+      float a = atan(q.x, -q.y), k = floor(a / (TAU / 60.) + .5);
+      put(mat(lin(uPrint), vec3(0, 0, 1), .5, .15), cov(max(abs(a - k * TAU / 60.) * rq - (mod(k, 5.) == 0. ? 1.1 : .55), abs(rq - 110.) - (mod(k, 5.) == 0. ? 3.8 : 2.2))));
+      put(mat(uMetal, tilt(uq, .0), .08, 1.), cov(abs(rq - 106.) - 1.1));
+    }
+    put(mat(uMetal, tilt(uq, clamp((rq - 131.5) / 7.5, -1., 1.) * 1.0), .055, 1.), cov(abs(rq - 131.5) - 7.5));
+    put(M(vec3(.02), vec3(0, 0, 1), 1., 0., vec2(1, 0), 0., .4), cov(abs(rq - 124.) - .8));
+  }
+
+  /* printing and the applied crest */
+  vec2 uv = (logical() - vec2(0, uY0)) / vec2(1000, uLogH), t = vec2(1.3) / vec2(1000, uLogH);
+  vec4 de = texture(uDecal, uv);
+  if (de.r > 0.) put(mat(lin(uPrint), vec3(0, 0, 1), .45, .2), de.r);
+  float sh = texture(uDecal, uv - vec2(5, 7) / vec2(1000, uLogH)).b;
+  if (r < 360.) g.ao *= 1. - .6 * sh * (1. - de.g);
+  if (de.g > 0.) {
+    vec2 gr = vec2(texture(uDecal, uv + vec2(t.x, 0)).b - texture(uDecal, uv - vec2(t.x, 0)).b, texture(uDecal, uv + vec2(0, t.y)).b - texture(uDecal, uv - vec2(0, t.y)).b);
+    put(mat(uMetal, normalize(vec3(-gr * 2.6, 1)), .09, 1.), de.g);
+  }
+
+  float fa = gc + drop * (1. - gc);
+  g.ao *= gc / max(fa, 1e-4); gc = fa;
+  vec3 n = normalize(g.n);
+  o0 = vec4(pow(max(g.a, 0.), vec3(1. / 2.2)), gc);
+  o1 = vec4(n.xy * .5 + .5, g.r, g.m);
+  o2 = vec4(normalize(g.t + 1e-5) * .5 + .5, g.an, g.ao);
+}`;
+
+/* ------------------------------------------------------------------ per frame */
+const FS_LIGHT = HEAD + SHADE + `
+uniform sampler2D u0, u1, u2; out vec4 o;
+void main() {
+  ivec2 ij = ivec2(gl_FragCoord.xy);
+  vec4 a = texelFetch(u0, ij, 0); if (a.a < .002) discard;
+  vec4 b = texelFetch(u1, ij, 0), c = texelFetch(u2, ij, 0);
+  vec2 nxy = b.xy * 2. - 1.;
+  vec3 n = normalize(vec3(nxy, sqrt(max(.04, 1. - dot(nxy, nxy)))));
+  vec3 col = finish(shade(lin(a.rgb), n, b.z, b.w, c.xy * 2. - 1., c.z, logical() - vec2(500, 700)) * c.w);
+  col += (hash(gl_FragCoord.xy) - .5) / 255.;
+  o = vec4(col * a.a, a.a);
+}`;
+
+const FS_COPY = `#version 300 es
+precision highp float; uniform sampler2D uLit; out vec4 o;
+void main() { o = texelFetch(uLit, ivec2(gl_FragCoord.xy), 0); }`;
+
+const FS_TOUR = HEAD + SHADE + `
+uniform vec3 uMetal; uniform float uCage, uBal, uEsc, uFork;
+out vec4 o;
+vec4 acc;
+void over(vec3 c, float a) { acc = vec4(c * a, a) + acc * (1. - a); }
+void shadow(float d, float k) { over(vec3(0), k * smoothstep(7., -3., d)); }
+void part(float d, vec3 alb, float bw, float slope, float rough, vec2 t, float an, vec2 p) {
+  vec2 g = vec2(dFdx(d), -dFdy(d)); g /= max(length(g), 1e-5);
+  float a = cov(d); if (a <= 0.) return;
+  float s = clamp(1. + d / bw, 0., 1.);
+  over(finish(shade(alb, normalize(vec3(g * s * slope, 1)), rough, 1., t, an, p)), a);
+}
+float escape(vec2 q) {
+  float r = length(q), a = atan(q.y, q.x) - uEsc, w = fract(a * 20. / TAU);
+  float rim = max(r - (17. + 8. * w * w * w), 13.5 - r);
+  float sa = abs(mod(a + PI / 4., PI / 2.) - PI / 4.);
+  return min(min(rim, max(sin(sa) * r - 1.8, r - 14.)), r - 5.5);
+}
+float balance(vec2 q) {
+  vec2 l = unrot(q, uBal); float r = length(l), a = atan(l.y, l.x);
+  float rim = abs(r - 71.) - 4.6;
+  float arm = max(abs(l.y) - mix(5.5, 2.6, smoothstep(10., 50., r)), r - 68.);
+  float st = TAU / 14., an = mod(a, st) - st * .5;
+  float screws = length(vec2(cos(an), sin(an)) * r - vec2(77.5, 0)) - 4.4;
+  return min(min(rim, arm), min(screws, r - 13.));
+}
+float spring(vec2 q) {
+  float r = length(q), r0 = 13., r1 = 45., pitch = 6.4;
+  float a = atan(q.y, q.x) - uBal * clamp((r1 - r) / (r1 - r0), 0., 1.);
+  float k = (r - r0) / pitch - a / TAU;
+  return max(abs(fract(k + .5) - .5) * pitch - .7, max(r0 - r, r - r1));
+}
+float lower(vec2 q) {
+  vec2 l = unrot(q, uCage); float r = length(l), a = atan(l.x, -l.y);
+  float sa = mod(a, TAU / 3.) - TAU / 6.;
+  return min(abs(r - 96.) - 4.4, max(abs(sin(sa)) * r - 4.5, max(r - 96., -cos(sa) * r)));
+}
+float bridge(vec2 q) {
+  vec2 l = unrot(q, uCage); float r = length(l), a = atan(l.x, -l.y) - .42 * sin(PI * clamp(r / 98., 0., 1.));
+  float sa = mod(a + TAU / 6., TAU / 3.) - TAU / 6.;
+  float w = mix(8.5, 2.7, smoothstep(12., 62., r)) + 2.6 * smoothstep(70., 95., r);
+  float arm = max(abs(sin(sa)) * r - w, max(r - 96., -cos(sa) * r));
+  float a0 = atan(l.x, -l.y), sb = mod(a0 + TAU / 6., TAU / 3.) - TAU / 6.;
+  float boss = length(vec2(sin(sb), cos(sb)) * r - vec2(0, 93)) - 9.;
+  return min(min(arm, boss), r - 15.);
+}
+void main() {
+  vec2 p = logical() - vec2(500, 700), q = p - vec2(0, 178);
+  float rq = length(q); if (rq > 123.) discard;
+  acc = vec4(0);
+  vec2 tg = vec2(-q.y, q.x) / max(rq, .001), so = vec2(6, 9);
+  vec3 gold = vec3(.90, .64, .30), steel = vec3(.66, .65, .64), blue = vec3(.045, .10, .42);
+
+  shadow(lower(q - so), .45);
+  part(lower(q), uMetal * .72, 3., .9, .16, tg, .3, p);
+
+  vec2 ep = unrot(q, uCage) - vec2(0, 56);
+  shadow(escape(ep - so * .6), .4);
+  part(escape(ep), steel, 2., .8, .14, vec2(-ep.y, ep.x) / max(length(ep), 1.), .4, p);
+  part(length(ep) - 3.4, vec3(.60, .02, .14), 3., 1.3, .04, tg, 0., p);
+
+  shadow(balance(q - so), .42);
+  part(balance(q), gold, 3.6, 1.15, .11, tg, .25, p);
+  float sc = balance(q);
+  if (abs(rq - 77.5) < 4.6) part(max(sc + 2.4, abs(rq - 77.5) - 1.1), gold * .35, 1., .2, .3, tg, 0., p);
+
+  vec2 fq = unrot(unrot(q, uCage) - vec2(0, 34), uFork);
+  float fork = min(sdSeg(fq, vec2(0, -20), vec2(0, 8)) - 2.6, min(sdSeg(fq, vec2(0, 6), vec2(-13, 13)) - 2.4, sdSeg(fq, vec2(0, 6), vec2(13, 13)) - 2.4));
+  shadow(fork - 1., .25);
+  part(fork, steel, 2.2, 1., .1, tg, 0., p);
+
+  shadow(spring(q - so * .5), .28);
+  part(spring(q), vec3(.14, .30, .85), .9, .7, .18, tg, .5, p);
+
+  float br = bridge(q);
+  shadow(bridge(q - so * 1.3), .46);
+  vec2 rad_ = q / max(rq, .001);
+  part(br, steel * 1.12, 3.4, 1.35, .075, rad_, br < -3.4 ? .75 : 0., p);
+
+  vec2 l = unrot(q, uCage);
+  for (int i = 0; i < 3; i++) {
+    vec2 s = l - 93. * cw(float(i) * TAU / 3.);
+    float d = length(s) - 5.2;
+    part(d, blue, 4., 1.1, .09, tg, 0., p);
+    part(max(abs(unrot(s, .6 + float(i)).y) - .85, d + .8), blue * .15, 1., .0, .4, tg, 0., p);
+  }
+  float ptr = max(abs(l.x) - (l.y + 117.) * .42, max(-117. - l.y, l.y + 101.));
+  shadow(ptr, .2);
+  part(ptr, uMetal, 2., 1., .08, tg, 0., p);
+
+  shadow(length(q - so * .7) - 11., .4);
+  part(length(q) - 11.5, uMetal, 4., 1.3, .07, tg, 0., p);
+  part(length(q) - 6.2, vec3(.62, .02, .16), 6., 1.5, .03, tg, 0., p);
+  o = acc;
+}`;
+
+const VS_HAND = `#version 300 es
+uniform float uK, uY0, uAng, uL, uTail, uW; uniform vec2 uRes, uOff; out vec2 vL;
+void main() {
+  vec2 c = vec2(gl_VertexID & 1, gl_VertexID >> 1);
+  vL = vec2(mix(-uW - 16., uW + 16., c.x), mix(-uL - 14., uTail + 14., c.y));
+  float s = sin(uAng), k = cos(uAng);
+  vec2 p = vec2(500, 700) + uOff + vec2(k * vL.x - s * vL.y, s * vL.x + k * vL.y);
+  vec2 px = (p - vec2(0, uY0)) * uK; gl_Position = vec4(px.x / uRes.x * 2. - 1., 1. - px.y / uRes.y * 2., 0, 1);
+}`;
+const FS_HAND = HEAD + SHADE + `
+uniform float uAng, uL, uTail, uW, uShadow; uniform vec3 uHandM; in vec2 vL; out vec4 o;
+void main() {
+  vec2 q = vec2(abs(vL.x), vL.y), tip = vec2(0, -uL);
+  float base = -30.;
+  float d1 = dot(q - tip, normalize(vec2(base + uL, -uW)));
+  float d2 = dot(q - vec2(uW, base), normalize(vec2(uTail - base, .66 * uW)));
+  float d = max(max(d1, d2), q.y - uTail);
+  if (uShadow > 0.) { o = vec4(0, 0, 0, uShadow * smoothstep(9., -5., d)); return; }
+  float a = cov(d); if (a <= 0.) discard;
+  float s = sin(uAng), k = cos(uAng), side = vL.x < 0. ? -1. : 1.;
+  vec2 nl = vec2(side * .50, 0);
+  vec3 n = normalize(vec3(k * nl.x - s * nl.y, s * nl.x + k * nl.y, 1));
+  vec3 col = shade(uHandM, n, .06, 1., vec2(-s, k), 0., logical() - vec2(500, 700));
+  col += uHandM * (side < 0. ? .10 : -.02);
+  col *= 1. - .35 * (1. - smoothstep(0., 1.1, q.x)) + .55 * exp(-pow((q.x - .9) / .7, 2.));   // the ridge between the two facets
+  o = vec4(finish(col) * a, a);
+}`;
+
+const FS_CAP = HEAD + SHADE + `
+uniform vec3 uMetal; out vec4 o;
+void main() {
+  vec2 q = logical() - vec2(500, 700); float r = length(q);
+  float a = cov(r - 15.), s = .5 * smoothstep(24., 8., length(q - vec2(4, 7)));
+  vec3 n = normalize(vec3(q / 15. * .85, .62));
+  vec3 col = shade(uMetal, n, .07, 1., vec2(1, 0), 0., q);
+  col *= 1. - .8 * cov(max(abs(unrot(q, .75).y) - 1.5, r - 9.));
+  o = vec4(finish(col) * a, a + s * (1. - a));
+}`;
+
+const FS_GLASS = HEAD + SHADE + `
+out vec4 o;
+void main() {
+  vec2 p = logical() - vec2(500, 700), l = uLight * 60.; float r = length(p); if (r > 371.) discard;
+  float a = length(p - vec2(96, 130) - l);
+  float crescent = smoothstep(396., 440., a) * smoothstep(505., 452., a) * smoothstep(120., -240., p.x + p.y);
+  float low = exp(-pow((length(p - vec2(-70, -120) - l) - 440.) / 9., 2.)) * smoothstep(60., 280., p.x + p.y);
+  float band = exp(-pow((p.x * .8 + p.y * .6 - uLight.x * 420. + 120.) / 90., 2.));
+  vec3 c = vec3(.80, .86, 1.) * (crescent * .075 + low * .07 + band * .025) + vec3(.02, .05, .16) * smoothstep(300., 371., r) * .5;
+  o = vec4(c, 0);
+}`;
+
+/* ------------------------------------------------------------------ plumbing */
+let progs, tex, fbo, litFbo, litTex, litX = 9, litY = 9, decal, W = 0, H = 0, dirty = true, lost = false;
+const crest = new Image(); let crestReady = false;
+crest.onload = () => { crestReady = true; dirty = true; };
+crest.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(crestSVG);
+if (document.fonts) { Promise.all(['20px "LuxeSerif"', 'italic 20px "LuxeSerif"'].map(f => document.fonts.load(f))).then(() => { dirty = true; }); }
+
+function program(vs, fs) {
+  const p = gl.createProgram();
+  for (const [type, src] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) {
+    const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    gl.attachShader(p, s);
+  }
+  gl.linkProgram(p);
+  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+  const u = {}; for (let i = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS) - 1; i >= 0; i--) { const n = gl.getActiveUniform(p, i).name; u[n] = gl.getUniformLocation(p, n); }
+  return { p, u };
+}
+function init() {
+  progs = { build: program(VS_FULL, FS_BUILD), light: program(VS_FULL, FS_LIGHT), copy: program(VS_FULL, FS_COPY), tour: program(VS_FULL, FS_TOUR), hand: program(VS_HAND, FS_HAND), cap: program(VS_FULL, FS_CAP), glass: program(VS_FULL, FS_GLASS) };
+  fbo = gl.createFramebuffer(); litFbo = gl.createFramebuffer(); litTex = null; tex = []; decal = gl.createTexture(); W = H = 0; dirty = true;
+}
+function alloc(w, h) {
+  W = canvas.width = w; H = canvas.height = h;
+  tex.forEach(t => gl.deleteTexture(t));
+  gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+  tex = [0, 1, 2].map(i => {
+    const t = gl.createTexture(); gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t);
+    gl.texStorage2D(gl.TEXTURE_2D, 1, gl.RGBA8, w, h);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0 + i, gl.TEXTURE_2D, t, 0);
+    return t;
+  });
+  gl.drawBuffers([gl.COLOR_ATTACHMENT0, gl.COLOR_ATTACHMENT1, gl.COLOR_ATTACHMENT2]);
+  if (litTex) gl.deleteTexture(litTex);
+  litTex = gl.createTexture(); gl.activeTexture(gl.TEXTURE4); gl.bindTexture(gl.TEXTURE_2D, litTex); gl.texStorage2D(gl.TEXTURE_2D, 1, gl.RGBA8, w, h);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, litFbo); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, litTex, 0);
+}
+/* lettering and the crest, drawn once into a mask: red = print, green = raised metal, blue = its soft edge */
+function drawDecal() {
+  const c = document.createElement("canvas"); c.width = W; c.height = H;
+  const x = c.getContext("2d"), k = W / 1000;
+  x.fillStyle = "#000"; x.fillRect(0, 0, W, H); x.scale(k, k); x.translate(0, -view.y0); x.globalCompositeOperation = "lighter";
+  x.fillStyle = "#f00"; x.textAlign = "center"; x.textBaseline = "middle";
+  const font = (s, it) => { x.font = `${it ? "italic " : ""}${s}px LuxeSerif, Cardo, "Cormorant Garamond", Georgia, serif`; };
+  const spaced = (t, cx, cy, gap) => { const w = [...t].map(ch => x.measureText(ch).width + gap); let at = cx - (w.reduce((a, b) => a + b, 0) - gap) / 2; [...t].forEach((ch, i) => { x.fillText(ch, at + (w[i] - gap) / 2, cy); at += w[i]; }); };
+  font(20.5); spaced("GRAND TOURBILLON", 500, 597, 4);
+  font(18, true); x.fillText("Class of MMXXVIII", 500, 623);
+  font(13); spaced("DEGREE", 318, 720, 2.5); spaced("MOON", 682, 737, 3);
+  font(15, true); x.fillText(Math.round(degree() * 100) + "%", 318, 741);
+  font(14);
+  const t = "ELECTRICAL ENGINEERING", rr = 329, w = [...t].map(ch => x.measureText(ch).width + 2.5);
+  font(12.5);
+  let a = -w.reduce((p, q) => p + q, 0) / rr / 2;
+  [...t].forEach((ch, i) => { const m = a + w[i] / rr / 2; x.save(); x.translate(500 + rr * Math.sin(m), 700 + rr * Math.cos(m)); x.rotate(-m); x.fillText(ch, 0, 0); x.restore(); a += w[i] / rr; });
+  font(10.5);
+  for (let i = 0; i < 6; i++) { const an = i * Math.PI / 3; x.fillText(i ? i * 10 : 60, 500 + 118 * Math.sin(an), 878 - 118 * Math.cos(an)); }
+  if (crestReady) {
+    const cw = 112, ch = 116.4, cx = 500 - cw / 2, cy = 700 - 248;
+    x.drawImage(crest, cx, cy, cw, ch);
+    x.save(); x.shadowColor = "#00f"; x.shadowBlur = 4.5 * k; x.shadowOffsetX = 4000; x.drawImage(crest, cx - 4000 / k, cy, cw, ch); x.restore();
+  }
+  gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, decal);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, c);
+  for (const [p, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, p, v);
+}
+const moonPhase = () => ((Date.now() / 864e5 - 10962.76) / 29.530588853 % 1 + 1) % 1;   // days since the new moon of 6 Jan 2000
+const degree = () => Math.min(1, Math.max(0, (Date.now() - new Date(2024, 10, 10)) / (new Date(2028, 7, 1) - new Date(2024, 10, 10))));
+const c255 = c => c.map(v => v / 255);
+
+function use(pr) { gl.useProgram(pr.p); const u = pr.u; if (u.uRes) gl.uniform2f(u.uRes, W, H); if (u.uK) gl.uniform1f(u.uK, W / 1000); if (u.uY0) gl.uniform1f(u.uY0, view.y0); if (u.uMetal) gl.uniform3fv(u.uMetal, theme.metal); if (u.uHandM) gl.uniform3fv(u.uHandM, theme.hand); return u; }
+function build() {
+  drawDecal();
+  gl.bindFramebuffer(gl.FRAMEBUFFER, fbo); gl.viewport(0, 0, W, H); gl.disable(gl.BLEND);
+  const u = use(progs.build);
+  gl.uniform1i(u.uDecal, 3); gl.uniform1f(u.uLogH, view.h); gl.uniform2f(u.uFade, ...view.fade);
+  gl.uniform3fv(u.uDial, c255(theme.dial)); gl.uniform3fv(u.uPrint, c255(theme.print)); gl.uniform3fv(u.uStrap, c255(theme.strap)); gl.uniform3fv(u.uStitch, c255(theme.stitch));
+  gl.uniform1f(u.uDialM, theme.dm); gl.uniform1f(u.uFume, theme.fume); gl.uniform1f(u.uPhase, moonPhase()); gl.uniform1f(u.uPct, degree());
+  gl.drawArrays(gl.TRIANGLES, 0, 3);
+}
+
+let born = 0, mx = 0, my = 0, tx = 0, ty = 0, day = new Date().getDate();
+function frame(now) {
+  const d = new Date(); if (d.getDate() !== day) { day = d.getDate(); dirty = true; }
+  if (dirty) { build(); dirty = false; litX = 9; }
+  const t = now / 1000, age = born ? (now - born) / 1000 : 0, sweep = still ? 0 : Math.pow(1 - Math.min(1, age / 3.2), 3);
+  mx += (tx - mx) * .08; my += (ty - my) * .08;
+  const lx = mx - 1.5 * sweep + (still ? 0 : .20 * Math.sin(t * .42)), ly = my + (still ? 0 : .13 * Math.sin(t * .31 + 1));
+  let u;
+  gl.viewport(0, 0, W, H); gl.disable(gl.BLEND);
+  if (Math.abs(lx - litX) + Math.abs(ly - litY) > .005) {
+    litX = lx; litY = ly;
+    gl.bindFramebuffer(gl.FRAMEBUFFER, litFbo); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+    u = use(progs.light); gl.uniform2f(u.uLight, lx, ly);
+    tex.forEach((tx_, i) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, tx_); });
+    gl.uniform1i(u.u0, 0); gl.uniform1i(u.u1, 1); gl.uniform1i(u.u2, 2);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  }
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  u = use(progs.copy); gl.activeTexture(gl.TEXTURE4); gl.bindTexture(gl.TEXTURE_2D, litTex); gl.uniform1i(u.uLit, 4);
+  gl.drawArrays(gl.TRIANGLES, 0, 3);
+
+  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+  const sec = d.getSeconds() + d.getMilliseconds() / 1000, beat = Math.floor(sec * 5);
+  u = use(progs.tour); gl.uniform2f(u.uLight, lx, ly);
+  gl.uniform1f(u.uCage, beat / 5 * Math.PI / 30);                   // one turn a minute, five beats a second
+  gl.uniform1f(u.uBal, 2.6 * Math.sin(sec * Math.PI * 5));
+  gl.uniform1f(u.uEsc, beat * Math.PI / 20);
+  gl.uniform1f(u.uFork, beat % 2 ? .16 : -.16);
+  const k = W / 1000;
+  gl.enable(gl.SCISSOR_TEST);
+  gl.scissor(Math.floor(374 * k), Math.floor(H - (1004 - view.y0) * k), Math.ceil(252 * k), Math.ceil(252 * k));
+  gl.drawArrays(gl.TRIANGLES, 0, 3);
+  gl.disable(gl.SCISSOR_TEST);
+
+  const m = d.getMinutes() + sec / 60, h = d.getHours() % 12 + m / 60;
+  u = use(progs.hand); gl.uniform2f(u.uLight, lx, ly);
+  for (const [ang, L, tail, w, lift] of [[h * Math.PI / 6, 234, 46, 20, 1], [m * Math.PI / 30, 340, 60, 15.5, 1.6]]) {
+    gl.uniform1f(u.uAng, ang); gl.uniform1f(u.uL, L); gl.uniform1f(u.uTail, tail); gl.uniform1f(u.uW, w);
+    gl.uniform1f(u.uShadow, .46); gl.uniform2f(u.uOff, 8 * lift - lx * 6, 12 * lift - ly * 6); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    gl.uniform1f(u.uShadow, 0); gl.uniform2f(u.uOff, 0, 0); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  }
+  gl.enable(gl.SCISSOR_TEST);
+  gl.scissor(Math.floor(470 * k), Math.floor(H - (734 - view.y0) * k), Math.ceil(64 * k), Math.ceil(68 * k));
+  u = use(progs.cap); gl.uniform2f(u.uLight, lx, ly); gl.drawArrays(gl.TRIANGLES, 0, 3);
+  gl.disable(gl.SCISSOR_TEST);
+  u = use(progs.glass); gl.uniform2f(u.uLight, lx, ly); gl.drawArrays(gl.TRIANGLES, 0, 3);
+}
+
+let raf = 0, seen = true;
+function loop(now) {
+  raf = 0; if (lost) return;
+  const w = Math.min(1200, Math.round(canvas.clientWidth * Math.min(Math.max(devicePixelRatio || 1, 2), 3)));   // at least 2x, for smooth edges
+  if (w) { if (w !== W) { alloc(w, Math.round(w * view.h / 1000)); dirty = true; } frame(now); }
+  if (seen) raf = requestAnimationFrame(loop);
+}
+init();
+new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && !born) born = performance.now(); if (seen && !raf) raf = requestAnimationFrame(loop); }).observe(canvas);
+canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); lost = true; });
+canvas.addEventListener("webglcontextrestored", () => { lost = false; init(); raf = requestAnimationFrame(loop); });
+raf = requestAnimationFrame(loop);
+return {
+  view(name) { view = VIEWS[name]; W = 0; dirty = true; if (!raf) raf = requestAnimationFrame(loop); },
+  light(x, y) { tx = x; ty = y; }
+};
+}
+// watches: the Grand Tourbillon, the chronograph and 15 faces to swipe through (or tap a dot); tap a watch for full screen, tap again or Escape to close
 (()=>{const track=$("wtrack"),dots=$("wdots");
 document.body.insertAdjacentHTML("beforeend",`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs></defs><symbol id="w-crest" viewBox="20 10 895 930">${$("crest").innerHTML}</symbol></svg>`);
 const defs=document.body.lastElementChild.firstElementChild;
@@ -2534,25 +3209,48 @@ t=>hand(t.h*30,21,2.2,"#14307a","dauphine",110,70)+circ(110,70,2.4,"url(#w-steel
 ["X9","Star tiles",()=>{const sq=(x,y,r,a,f,e="")=>`<path d="M${[0,90,180,270].map(k=>pt(k+a,r,x,y)).join("L")}Z" fill="${f}" ${e}/>`,line='stroke="#f3e3bd" stroke-width="1"';let g=kase("gold","cream")+circ(110,110,90,"#0f5c66");[0,30,60].forEach(a=>g+=sq(110,110,70,a+15,"none",line));[0,30,60].forEach(a=>g+=sq(110,110,52,a,"#e9d3a1",'stroke="#a37f2c" stroke-width=".8"'));[0,30,60].forEach(a=>g+=sq(110,110,34,a+15,"#14757f",line));g+=circ(110,110,22,"#e9d3a1",'stroke="#a37f2c"');for(let i=0;i<12;i++){const[x,y]=pt(i*30,78);g+=sq(x,y,9,0,"#e9d3a1")+sq(x,y,9,45,"#e9d3a1")+circ(x,y,3,i%3?"#0f5c66":"#b3261e")}return g+logo(101,18,"#0f5c66")},
 t=>hand(t.h*30,44,4.6,"#2b1606","dauphine")+hand(t.m*6,70,3.2,"#2b1606","dauphine")+hand(t.s*6,76,.9,"#b3261e","line")+hub("gold","#2b1606")],
 ["X10","Salmon sector",()=>{grad("salmon",["#ffd9c4","#efb095","#d8917a"],"radial",R);let g=kase("steel","salmon");[86,80,56].forEach(r=>g+=circ(110,110,r,"none",'stroke="#2a1a14" stroke-width=".7"'));g+=ticks(60,80,86,"#2a1a14",.6);for(let i=0;i<12;i++)g+=ln(pt(i*30,56),pt(i*30,80),"#2a1a14",.6);[12,2,4,8,10].forEach(n=>g+=tx(...pt(n*30,68),n,13,"#2a1a14",SERIF));[1,3,5,7,9,11].forEach(n=>g+=ln(pt(n*30,62),pt(n*30,74),"#2a1a14",3));return g+logo(66,17,"#2a1a14")+circ(110,151,24,"url(#w-salmon)",'stroke="#2a1a14" stroke-width=".8"')+Array.from({length:60},(_,i)=>ln(pt(i*6,i%5?21:18,110,151),pt(i*6,23,110,151),"#2a1a14",i%5?.35:.9)).join("")},
-t=>hand(t.s*6,20,.9,"#14307a","line",110,151)+circ(110,151,2,"#14307a")+hand(t.h*30,46,3.8,"#14307a","dauphine")+hand(t.m*6,76,2.8,"#14307a","dauphine")+hub("steel","#14307a")]];
+t=>hand(t.s*6,20,.9,"#14307a","line",110,151)+circ(110,151,2,"#14307a")+hand(t.h*30,46,3.8,"#14307a","dauphine")+hand(t.m*6,76,2.8,"#14307a","dauphine")+hub("steel","#14307a")],
+["Z9","Meteorite",()=>{let g=kase("steel","steel")+circ(110,110,90,"#8b909c")+`<clipPath id="w-mt"><circle cx="110" cy="110" r="90"/></clipPath><g clip-path="url(#w-mt)">`;for(let i=0;i<300;i++){const a=[25,82,143][(i*7)%3],c=pt(i*137.508,Math.sqrt((i+.5)/300)*92),len=8+(i*29)%34;g+=ln(pt(a,len/2,...c),pt(a+180,len/2,...c),["#e9ecf2","#5d6270","#c2c7d2","#787d8a"][i%4],.6+(i*13)%5*.55,'opacity=".5"')}g+="</g>";for(let i=0;i<12;i++)g+=`<g transform="rotate(${i*30} 110 110)"><rect x="${i?108.4:105.4}" y="26" width="3.2" height="${i%3?11:17}" fill="#f7f9fc" stroke="#39404f" stroke-width=".5"/>`+(i?"":`<rect x="111.4" y="26" width="3.2" height="17" fill="#f7f9fc" stroke="#39404f" stroke-width=".5"/>`)+"</g>";return g+logo(54,21,"#101a38")+tx(110,152,"METEORITE",6,"#101a38",'letter-spacing="2.5" font-weight="700"')},
+t=>hand(t.h*30,46,3.8,"#101a38","dauphine")+hand(t.m*6,72,2.8,"#101a38","dauphine")+hand(t.s*6,80,.9,"#ff7a1f","line")+hub("steel","#101a38")],
+["Z5","Dot matrix",()=>kase("steel","black")+logo(44,19,"#fff")+`<rect x="28" y="80" width="164" height="58" rx="6" fill="#120d02" stroke="#4a3808"/>`,
+t=>{const F=[[14,17,19,21,25,17,14],[4,12,4,4,4,4,14],[14,17,1,2,4,8,31],[31,2,4,2,1,17,14],[2,6,10,18,31,2,2],[31,16,30,1,1,17,14],[6,8,16,30,17,17,14],[31,1,2,4,8,8,8],[14,17,17,14,17,17,14],[14,17,17,15,1,2,12]];let g="";const dot=(c,r,on)=>circ(+(35.6+c*6.2).toFixed(1),+(90.4+r*6.2).toFixed(1),2.5,on?"#ffb020":"#33270a");[[p2(t.H)[0],0],[p2(t.H)[1],6],[p2(t.M)[0],14],[p2(t.M)[1],20]].forEach(([n,col])=>F[n].forEach((bits,r)=>{for(let c=0;c<5;c++)g+=dot(col+c,r,bits&(16>>c))}));for(let r=0;r<7;r++)g+=dot(12,r,(r===2||r===4)&&t.d.getMilliseconds()<600);for(let i=0;i<60;i++)g+=circ(68+(i%20)*4.4,153+Math.floor(i/20)*6,1.6,i<=t.S?"#ffb020":"#33270a");return g}]];
 const time=()=>{const d=new Date,s=d.getSeconds()+d.getMilliseconds()/1000,m=d.getMinutes()+s/60;return{d,s,m,h:d.getHours()%12+m/60,H:d.getHours(),M:d.getMinutes(),S:d.getSeconds()}};
 const live=[null],names=["Chronograph",...FACES.map(f=>f[1])];
 FACES.forEach(([code,name,base,dyn])=>{track.insertAdjacentHTML("beforeend",`<svg id="watch-${code}" viewBox="0 0 220 220" role="img" aria-label="${name}" tabindex="0">${base()}<g>${dyn(time())}</g>${glass}</svg>`);live.push([track.lastElementChild.querySelector(":scope>g:last-of-type"),dyn])});
+// the tourbillon goes first; it needs WebGL 2 and only starts when the clock is nearly on screen
+const tc=document.createElement("canvas");let lux=null,hole=null,held=null;
+tc.id="tourbillon";tc.width=1000;tc.height=1040;tc.tabIndex=0;tc.setAttribute("role","img");tc.setAttribute("aria-label","Grand Tourbillon");
+const gl2=window.WebGL2RenderingContext&&tc.getContext("webgl2",{premultipliedAlpha:true,antialias:false});
+if(gl2){track.prepend(tc);live.unshift(null);names.unshift("Grand Tourbillon")}
 dots.innerHTML=names.map(n=>`<button type="button" aria-label="Show ${n} watch" title="${n}"></button>`).join("");
 const pos=()=>track.clientWidth?track.scrollLeft/track.clientWidth:0;
 const mark=()=>[...dots.children].forEach((b,i)=>b.setAttribute("aria-current",i===Math.round(pos())));
 dots.onclick=e=>{const i=[...dots.children].indexOf(e.target);if(i>=0)track.scrollTo({left:i*track.clientWidth,behavior:"smooth"})};
-track.addEventListener("scroll",mark,{passive:true});mark();
+track.addEventListener("scroll",mark,{passive:true});
+// adding the first slide can leave the browser snapped to the old one, so go to the start
+const start=()=>{track.scrollLeft=0;mark()};start();requestAnimationFrame(start);
 // only the watch in view is redrawn, and only while the section is on screen
 let raf=0,last=0;
 const loop=ms=>{if(ms-last>45){last=ms;const x=pos();new Set([Math.floor(x+.02),Math.ceil(x-.02)]).forEach(i=>{const w=live[i];if(w)w[0].innerHTML=w[1](time())})}raf=requestAnimationFrame(loop)};
 new IntersectionObserver(([e])=>{cancelAnimationFrame(raf);if(e.isIntersecting)raf=requestAnimationFrame(loop)}).observe(track);
 let o=null,from=null;
-const close=()=>{if(!o)return;o.remove();o=null;document.body.style.overflow="";from.focus({preventScroll:true})};
-const open=el=>{if(o)return;from=el;const v=el.viewBox.baseVal;o=document.createElement("div");o.id="clockfs";o.tabIndex=-1;o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label","Clock, full screen");
-o.innerHTML=`<svg viewBox="0 0 ${v.width} ${v.height}"><use href="#${el.id}" width="${v.width}" height="${v.height}"/></svg>`;o.onclick=close;document.body.append(o);document.body.style.overflow="hidden";o.focus()};
+const half=v=>Math.max(-.5,Math.min(.5,v));
+const aim=e=>{if(!lux||(e.pointerType!=="mouse"&&!held))return;const r=tc.getBoundingClientRect();lux.light(half((e.clientX-r.left)/r.width-.5)*1.5,half((e.clientY-r.top)/r.height-.5)*1.2)};
+tc.addEventListener("pointermove",aim);tc.addEventListener("pointerleave",()=>lux&&lux.light(0,0));
+addEventListener("deviceorientation",e=>{if(lux&&!held&&e.gamma!=null){const c=v=>Math.max(-.7,Math.min(.7,v));lux.light(c(e.gamma/35),c((e.beta-45)/40))}});
+if(gl2)new IntersectionObserver(([e],io)=>{if(!e.isIntersecting)return;io.disconnect();
+try{lux=Luxe(tc,`<svg xmlns="http://www.w3.org/2000/svg" width="895" height="930" viewBox="20 10 895 930" fill="#00ff00">${$("crest").innerHTML}</svg>`)}catch(err){console.error(err)}
+if(!lux){tc.remove();dots.firstElementChild.remove();live.shift();mark()}},{rootMargin:"900px 0px"}).observe(track);
+const close=()=>{if(!o)return;if(o.contains(tc)){held=null;hole.replaceWith(tc);lux.light(0,0);lux.view("card")}o.remove();o=null;document.body.style.overflow="";from.focus({preventScroll:true})};
+const open=el=>{if(o||(el===tc&&!lux))return;from=el;const v=el===tc?null:el.viewBox.baseVal;o=document.createElement("div");o.id="clockfs";o.tabIndex=-1;o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label","Clock, full screen");
+if(v){o.innerHTML=`<svg viewBox="0 0 ${v.width} ${v.height}"><use href="#${el.id}" width="${v.width}" height="${v.height}"/></svg>`;o.onclick=close}
+else{// move the live watch into the overlay, leaving a space of the same size behind
+hole=document.createElement("div");hole.className="hole";hole.style.height=tc.offsetHeight+"px";tc.replaceWith(hole);o.append(tc);lux.view("full");
+let at=null;o.onpointerdown=e=>{at=[e.clientX,e.clientY];held=true};o.onpointermove=e=>{if(e.target!==tc)aim(e)};o.onpointerup=o.onpointercancel=()=>held=null;
+o.onclick=e=>{if(!at||Math.hypot(e.clientX-at[0],e.clientY-at[1])<10)close()}}
+document.body.append(o);document.body.style.overflow="hidden";o.focus()};
 $("clock").setAttribute("tabindex","0");
-const hit=e=>e.target.closest("#wtrack>svg");
+const hit=e=>e.target.closest("#wtrack>svg,#wtrack>canvas");
 track.onclick=e=>{const w=hit(e);if(w)open(w)};
 track.addEventListener("keydown",e=>{const w=hit(e);if(w&&(e.key==="Enter"||e.key===" ")){e.preventDefault();open(w)}});
 addEventListener("keydown",e=>{if(e.key==="Escape")close()})})();
