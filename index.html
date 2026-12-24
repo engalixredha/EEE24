@@ -3136,16 +3136,18 @@ function frame(now) {
   u = use(progs.glass); gl.uniform2f(u.uLight, lx, ly); gl.drawArrays(gl.TRIANGLES, 0, 3);
 }
 
-let raf = 0, seen = true;
+let raf = 0, seen = true, light_ = false;
 function loop(now) {
   raf = 0; if (lost) return;
-  const w = Math.min(1200, Math.round(canvas.clientWidth * Math.min(Math.max(devicePixelRatio || 1, 2), 3)));   // at least 2x, for smooth edges
+  // drawn at twice the screen's own pixels and scaled down, for fine detail and smooth edges; lighter if the phone's graphics ever give up
+  const dpr = Math.min(devicePixelRatio || 1, 3);
+  const w = Math.round(Math.min(light_ ? 1200 : 2400, gl.getParameter(gl.MAX_TEXTURE_SIZE) / 1.4, canvas.clientWidth * (light_ ? Math.max(dpr, 2) : dpr * 2)));
   if (w) { if (w !== W) { alloc(w, Math.round(w * view.h / 1000)); dirty = true; } frame(now); }
   if (seen) raf = requestAnimationFrame(loop);
 }
 init();
 new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && !born) born = performance.now(); if (seen && !raf) raf = requestAnimationFrame(loop); }).observe(canvas);
-canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); lost = true; });
+canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); lost = true; light_ = true; });
 canvas.addEventListener("webglcontextrestored", () => { lost = false; init(); raf = requestAnimationFrame(loop); });
 raf = requestAnimationFrame(loop);
 return {
