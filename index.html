@@ -1050,9 +1050,9 @@ background-image:linear-gradient(180deg,transparent 6%,#ffffff80 6% 7.2%,transpa
 @keyframes allIn{from{opacity:0;transform:translateY(24px) rotateY(-70deg) scale(.84)}}
 @media(prefers-reduced-motion:reduce){#everyone .grid button{animation:none}}
 /* the normal view */
-#st h2{margin-bottom:22px}
+#st h2{margin-bottom:16px}
 .kick{position:relative;z-index:1;padding:0 max(20px,calc((100vw - 1100px)/2));margin:0;color:#8fb0ff;font:500 .72rem/1.6 Roboto,Poppins,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase}
-#st{--cw:min(68vw,42vh,300px)}
+#st{--cw:min(68vw,40vh,300px)}
 #st #students{touch-action:pan-y;padding:0 calc((100vw - var(--cw))/2)}
 #st #students .card{width:var(--cw)}
 #students .card{transform-origin:50% 50%}
@@ -1072,7 +1072,44 @@ background-image:linear-gradient(180deg,transparent 6%,#ffffff80 6% 7.2%,transpa
 .pips button:before{content:"";width:9px;height:10px;background:#4d86ff59;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);transition:scale .2s,background .2s}
 .pips button[aria-current]:before{background:#fff;scale:1.45}
 .seeall{margin-top:10px}
-@media(max-height:700px){#st h2{margin-bottom:12px}#st .who{margin-top:15px}#st .who b{font-size:2.1rem}.pips{margin-top:2px}.seeall{margin-top:4px;padding:8px 22px}}
+@media(max-height:700px){#st h2{margin-bottom:8px}#st .who{margin-top:15px}#st .who b{font-size:2.1rem}.pips{margin-top:2px}.seeall{margin-top:4px;padding:8px 22px}}
+/* Our students: the view switch, and the Full and Cover views */
+.sv-tabs{position:absolute;z-index:3;left:50%;translate:-50% 0;top:calc(100vh - 48px);top:calc(100svh - 48px - env(safe-area-inset-bottom,0px));display:flex;gap:2px;padding:3px;border:1px solid #4d86ff66;border-radius:999px;background:#000d30e6;white-space:nowrap}
+#st .stage{padding-bottom:56px;padding-bottom:calc(100lvh - 100svh + 56px);box-sizing:border-box}
+.sv-tabs button{border:0;border-radius:999px;background:none;color:#cfdcff;font:500 .76rem/1.2 Roboto,Poppins,system-ui,sans-serif;padding:7px 16px;cursor:pointer}
+.sv-tabs button[aria-pressed=true]{background:#fff;color:#001548}
+#st .stage:is([data-view=full],[data-view=cover]) :is(.kick,h2){z-index:2}
+#st .stage:is([data-view=full],[data-view=cover]) :is(#students,.who,.pips,.seeall){opacity:0;pointer-events:none}
+.sv-layer{position:absolute;inset:0;z-index:1;overflow:hidden;touch-action:pan-y}
+.sv-layer[hidden]{display:none}
+.sv-ui{position:absolute;left:0;right:0;top:0;height:100vh;height:100svh;pointer-events:none}
+.sv-ui button{pointer-events:auto}
+.sv-layer img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%;pointer-events:none}
+.sv-ini{display:grid;place-items:center;width:100%;height:100%;color:#4d86ff;font:400 5rem "Bebas Neue",Roboto,sans-serif}
+.sv-info{position:absolute;left:50%;translate:-50% 0;bottom:calc(60px + env(safe-area-inset-bottom,0px));padding:0 20px}
+.sv-acts{display:flex;justify-content:center;gap:8px;margin-top:10px}
+.sv-acts button{min-width:88px;border:1px solid #4d86ff;border-radius:999px;background:#001548d9;color:#fff;font:500 .82rem/1.2 Roboto,Poppins,system-ui,sans-serif;padding:10px 16px;cursor:pointer}
+.sv-frame{position:absolute;top:0;bottom:0;left:50%;translate:-50% 0;overflow:hidden}
+.sv-slide{position:absolute;inset:0;overflow:hidden;background:#10307a}
+.sv-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(#000d30f2,#000d30b3 var(--head),#000d3000 calc(var(--head) + 70px),#000d3000 52%,#000d30e6 80%,#000d30)}
+.sv-seg{position:absolute;left:50%;translate:-50% 0;display:flex;gap:3px}
+.sv-seg i{flex:1;height:2px;background:#ffffff4d}.sv-seg i.on{background:#fff}
+.sv-name{overflow:hidden;white-space:nowrap;font:400 min(27vw,13vh,124px)/.95 "Bebas Neue","Oswald","Roboto Condensed",Roboto,sans-serif;letter-spacing:.02em}
+.sv-name span{display:inline-block}
+.sv-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.sv-row span{color:#8fb0ff;font:500 .74rem/1.4 Roboto,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.sv-row b{font:400 1.6rem "Bebas Neue",Roboto,sans-serif;white-space:nowrap}
+.sv-medal{display:flex;justify-content:flex-end}
+.sv-medal .sv-win{width:19%;max-width:76px;margin-bottom:6px;rotate:8deg;filter:drop-shadow(0 6px 7px #0009)}
+.sv-win svg{display:block;width:100%;height:auto}
+.sv-word{position:absolute;left:0;right:0;text-align:center;white-space:nowrap;font-family:"Bebas Neue","Oswald","Roboto Condensed",Roboto,sans-serif;line-height:.95;letter-spacing:.02em}
+.sv-word span{display:inline-block}
+.sv-card{position:absolute;cursor:pointer}
+.sv-card>div:first-child{width:100%;height:100%;overflow:hidden;background:#10307a;clip-path:polygon(0 0,100% 0,100% 88%,84% 100%,0 100%)}
+.sv-card .sv-win{position:absolute;right:-12px;bottom:-14px;width:30%;rotate:8deg;filter:drop-shadow(0 6px 7px #0009);pointer-events:none}
+.sv-under{position:absolute;left:0;right:0;text-align:center}
+.sv-under span{display:block;min-height:1.4em;color:#8fb0ff;font:500 .72rem/1.4 Roboto,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.sv-under b{font:400 1.3rem "Bebas Neue",Roboto,sans-serif}
 </style><body>
 <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><nav id="menu" hidden></nav>
 <header id="intro"><div class="stage hex"><canvas id="crest3d" role="img" aria-label="EEE28"></canvas><div id="mark"><svg class="logo" viewBox="20 10 895 930" role="img" aria-label="EEE28"><g class="pc"><path d="M40 255 L450 28 L450 118 L115 300 L118.8128034 513.02688988 L237.09508561 456.4299424 L237.93416522 519.51108591 L114.71291866 574.5692603 L111.19673157 721.85339355 L231.27224731 773.63024902 L232.45533752 842.10009766 L48.30292892 765.12561035 L40 255 Z" /></g><g class="pc"><path d="M258 291 L450 186 L450 271 L330 338 L329.99999752 502.61243055 L450 435.05004883 L450 511.18276759 L330.25793705 578.03826583 L329.04849243 819.22924805 L396.35470581 849.56726074 L396.46292114 920.23516846 L269.6161499 857.17828369 L258 291 Z" /></g><g class="pc"><path d="M478 28 L893 257 L893 331.21362305 L558 158 L558 201 L893 386 L893 473 L558 289 L557.15498958 473.68421053 L717.62408447 397.87530518 L795.99078369 440.75979614 L478.86123657 586.33972168 L478 28 Z" /></g><g transform="matrix(1 0 0 .929 -190 -14.36)"><g class="pc"><path transform="matrix(1, 0, 0, 0.963513076305389, 0, 36.8517913818359)" d="M607 715 L634 673 L788 595 L830 620 L830 735 L812 757 L671 859 L671 905 L830 826 L830 901 L607 1010 L607 848 L630 818 L762 720 L762 679 L671 720 L671 745 L607 777 L607 715 Z" fill-rule="evenodd" /></g><g class="pc"><path d="M850.71289062 626.83306885 L878 575 L1012 502 L1083 542 L1083 624 L1048 659 L1083 681 L1083 761.41870117 L1053 793.6706543 L888.93640137 872.6340332 L851 859 L851 759 L878 729 L851 710 L850.71289062 626.83306885 Z M920 622 L1011 574 L1011 633 L920 683 L920 622 Z M920 750 L1011 701 L1011 764 L920 810 L920 750 Z" fill-rule="evenodd" /></g></g></svg></div><div id="land"></div><div id="wipe"></div><p id="hint"></p></div></header>
@@ -2145,7 +2182,7 @@ return Array.from({length:GN},(_,k)=>{let t=k/GN*tot,i=0;while(t>L[i]){t-=L[i];i
 circPts=()=>Array.from({length:GN},(_,k)=>{const a=(-135+k/GN*360)*Math.PI/180;return[50+50*Math.cos(a),50+50*Math.sin(a)]}),
 poly=a=>"polygon("+a.map(v=>v[0].toFixed(2)+"% "+v[1].toFixed(2)+"%").join(",")+")";
 function morph(out){moves.forEach(a=>a.cancel());moves=[];killGhost();
-const card=list.children[from],b=card&&card.getBoundingClientRect(),W=profile.clientWidth,H=profile.clientHeight,
+const card=(window.__svEl&&window.__svEl(from))||list.children[from],b=card&&card.getBoundingClientRect(),W=profile.clientWidth,H=profile.clientHeight,
 seen=b&&b.width&&b.right>0&&b.left<W&&b.bottom>0&&b.top<H,pic=profile.querySelector(".pic"),
 o={duration:calm?0:650,easing:"cubic-bezier(.3,.7,.2,1)",fill:"both",direction:out?"reverse":"normal"};
 const start=seen?{clipPath:`inset(${b.top}px ${innerWidth-b.right}px ${innerHeight-b.bottom}px ${b.left}px)`}:{clipPath:"inset(45% 45% 45% 45%)",opacity:0};
@@ -3674,7 +3711,7 @@ const intro=$("intro"),st=$("st"),tri=$("tri"),stage=intro.firstElementChild,stu
 // Scroll tuning, in screen heights (SPEED: higher = slower students)
 const LOGO=2,HOLD=1.2,WIPE=1.8,PAUSE=.3,SPEED=1.8;
 const ps=$("ps"),pel=$("posts"),pcards=[...pel.children],HOLDP=.8,MOVEP=.45;let psTop=0,pstep=1,pact=-1;
-let extras,step=1,sig="",cur=scrollY,raf=0,then=0,travel=0,H=1,W=1,stTop=0,triTop=0,triLen=1;
+let extras,views,step=1,sig="",cur=scrollY,raf=0,then=0,travel=0,H=1,W=1,stTop=0,triTop=0,triLen=1;
 const lens=paths.map(p=>p.getTotalLength());
 paths.forEach((p,i)=>p.style.strokeDasharray=lens[i]);
 // the 3D opening: it animates on its own, only until the next section has covered it
@@ -3715,7 +3752,7 @@ else{set($("mark"),"opacity",String(a?round(1-r):0));set($("mark"),"transform",`
 stage.classList.toggle("idle",lin>0);
 const x=travel*c((cur-stTop-(WIPE+PAUSE)*H)/(travel*SPEED||1));
 set($("students"),"transform",`translate3d(${-Math.round(x*2)/2}px,0,0)`);
-if(extras)extras.focus(x/step,x);
+if(extras){extras.focus(x/step,x);if(views)views.render(x/step)}
 const t=c((cur-triTop)/triLen),big=wide.matches;
 figs.forEach((g,i)=>{const v=big?(calm?+(t*3.2>=i):c((t*3.2-i)/.7)):(calm?1:c(t*3.4-i));set(g,"clipPath",`inset(0 ${round(100*(1-v))}% 0 0)`)});
 {const n=pcards.length;if(n){const per=HOLDP+MOVEP,u=Math.max(0,Math.min((n-1)*per+HOLDP,(cur-psTop)/H)),k=Math.min(n-1,Math.floor(u/per)),r=u-k*per,pos=k>=n-1?n-1:k+(r<HOLDP?0:ease((r-HOLDP)/MOVEP));
@@ -4726,8 +4763,94 @@ function studentFocus(stage,list,goTo,drag){
   shut.onclick=()=>close();addEventListener("keydown",e=>{if(e.key==="Escape")close()});
   return{focus};
 }
+/* Our students: two more ways to look at the class, Full and Cover, beside the cards.
+   All three follow the same page scroll, so switching keeps you on the same student. */
+function studentViews(stage,list,api){
+  const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,cards=[...list.children],n=cards.length,
+  make=(tag,cls,parent,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html)e.innerHTML=html;if(parent)parent.append(e);return e},
+  full=i=>cards[i].querySelector(":scope>p").textContent,first=i=>full(i).split(" ")[0],rest=i=>full(i).split(" ").slice(1).join(" "),no=i=>String(i+1).padStart(2,"0");
+  const tabs=make("div","sv-tabs",null,["cards","full","cover"].map(v=>`<button type="button" data-v="${v}">${v[0].toUpperCase()+v.slice(1)}</button>`).join(""));
+  tabs.setAttribute("role","group");tabs.setAttribute("aria-label","View");const title=stage.querySelector("h2");stage.append(tabs);
+  const layer=make("div","sv-layer",stage);
+  let mode="cards",pos=0,at=-1,items=[],unit=1,paint=()=>{},name=()=>{},song=null,shape="";
+  const photo=(i,parent)=>{const img=cards[i].querySelector(".ph img");if(!img){make("span","sv-ini",parent).textContent=first(i)[0];return}
+    const m=new Image;m.decoding="async";m.src=img.getAttribute("src");m.alt=full(i);m.draggable=false;parent.append(m)},
+  winner=(i,parent)=>{const s=cards[i].querySelector(".sticker:not(.bk)");if(s){const c=s.cloneNode(true);c.className="sv-win";parent.append(c)}};
+  const sync=()=>{if(!song||at<0)return;song.textContent=api.playing(cards[at])?"❚❚ Pause":"♪ Song"};
+  function actions(parent){
+    const bar=make("div","sv-acts",parent),button=(text,run)=>{const b=make("button",null,bar);b.type="button";b.textContent=text;b.onclick=run;return b};
+    song=button("♪ Song",()=>{const b=song;api.song(cards[at]).then(sync,()=>{b.textContent="No song yet";setTimeout(sync,1500)})});
+    button("Profile",()=>api.profile(at));button("See all",()=>stage.querySelector(".seeall").click())}
+  function build(){
+    layer.textContent="";at=-1;items=[];
+    const W=stage.clientWidth,ui=make("div","sv-ui"),H=(layer.append(ui),ui.offsetHeight),head=title.offsetTop+title.offsetHeight;
+    if(mode==="full"){
+      const w=Math.min(W,Math.max(H*.66,360)),frame=make("div","sv-frame",layer);frame.style.width=w+"px";layer.append(ui);
+      items=cards.map((c,i)=>{const s=make("div","sv-slide",frame);photo(i,s);return s});
+      make("div","sv-shade",frame).style.setProperty("--head",head+"px");
+      const seg=make("div","sv-seg",ui,"<i></i>".repeat(n));seg.style.cssText=`top:${head+12}px;width:${w-36}px`;
+      const info=make("div","sv-info",ui);info.style.width=w+"px";
+      const won=make("div","sv-medal",info),line=make("div","sv-name",info),row=make("div","sv-row",info,"<span></span><b></b>");actions(info);
+      unit=w;
+      paint=p=>items.forEach((s,i)=>{const o=i-p,v=Math.abs(o)<1;s.style.visibility=v?"":"hidden";if(v){s.style.transform=`translateX(${o*100}%)`;s.firstChild.style.transform=calm?"":`translateX(${-o*50}%)`}});
+      name=i=>{line.innerHTML=[...first(i)].map(c=>`<span>${c}</span>`).join("");line.style.fontSize="";const fit=line.clientWidth/line.scrollWidth;
+        if(fit<1)line.style.fontSize=parseFloat(getComputedStyle(line).fontSize)*fit*.98+"px";
+        if(!calm)[...line.children].forEach((c,k)=>c.animate([{transform:"translateY(105%)"},{transform:"none"}],{duration:450,delay:k*35,easing:"cubic-bezier(.2,.8,.2,1)",fill:"backwards"}));
+        row.firstChild.textContent=rest(i);row.lastChild.textContent=no(i)+" / "+n;won.textContent="";winner(i,won);[...seg.children].forEach((s,k)=>s.classList.toggle("on",k<=i))}
+    }else{
+      const top=head+14,room=H-top-164,big=Math.min(120,room*.17),ch=Math.max(150,Math.min(W*.96,room-big*.76,500)),cw=ch*.75,
+      at0=top+big*.76+Math.max(0,(room-big*.76-ch)/2),word=make("div","sv-word",layer,"<span></span>"),span=word.firstChild;
+      items=cards.map((c,i)=>{const card=make("div","sv-card",layer);card.style.cssText=`width:${cw}px;height:${ch}px;left:${(W-cw)/2}px;top:${at0}px`;card.dataset.i=i;photo(i,make("div",null,card));winner(i,card);return card});
+      const under=make("div","sv-under",layer,"<span></span><b></b>");under.style.top=at0+ch+10+"px";
+      layer.append(ui);const info=make("div","sv-info",ui);info.style.width=W+"px";actions(info);
+      unit=W*.7;
+      paint=p=>{items.forEach((c,i)=>{const o=i-p,v=Math.abs(o)<1.4;c.style.display=v?"":"none";if(v)c.style.transform=`translateX(${o*Math.min(W,cw*1.5)*.92}px) rotate(${o*9}deg) scale(${1-Math.min(1,Math.abs(o))*.14})`});
+        const d=Math.round(p)-p;word.style.transform=`translateX(${d*W*.6}px)`;word.style.opacity=1-Math.min(1,Math.abs(d)*1.8)};
+      name=i=>{span.textContent=first(i);word.style.fontSize="100px";const size=Math.min(big*1.4,100*Math.min(W-24,760)/span.offsetWidth,big*(W>700?1.3:1));
+        word.style.fontSize=size+"px";word.style.top=at0-size*.76+"px";under.firstChild.textContent=rest(i);under.lastChild.textContent="No. "+no(i)}
+    }
+  }
+  let shown=0,timer=0,ease=0;
+  const draw=p=>{shown=p;paint(p);const i=Math.round(p);if(i!==at){at=i;name(i);sync()}},
+  // when the page stops between two students, glide onto the nearer one
+  settle=()=>{if(sw){timer=setTimeout(settle,160);return}const from=shown,to=Math.round(pos),t0=performance.now(),
+    tick=t=>{const k=Math.max(0,Math.min(1,(t-t0)/(calm?1:280)));draw(from+(to-from)*k*(2-k));if(k<1)ease=requestAnimationFrame(tick)};ease=requestAnimationFrame(tick)};
+  function render(p,again){p=Math.max(0,Math.min(n-1,p));if(p===pos&&!again)return;pos=p;clearTimeout(timer);cancelAnimationFrame(ease);if(mode==="cards")return;
+    draw(p);if(Math.abs(p-Math.round(p))>.001)timer=setTimeout(settle,160)}
+  const measure=()=>[stage.clientWidth,stage.clientHeight,title.offsetTop].join();
+  function set(v){mode=v;stage.dataset.view=v;[list,...stage.querySelectorAll(":scope>.who,:scope>.pips,:scope>.seeall")].forEach(e=>e.inert=v!=="cards");layer.hidden=v==="cards";layer.className="sv-layer sv-"+v;
+    [...tabs.children].forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
+    if(v!=="cards"){shape=measure();build();render(pos,true)}
+    try{localStorage.setItem("studentView",v)}catch{}}
+  tabs.onclick=e=>{const b=e.target.closest("button");if(b)set(b.dataset.v)};
+  new ResizeObserver(()=>{if(mode!=="cards"&&measure()!==shape)set(mode)}).observe(stage);
+  // swipe sideways: the view follows the finger, then settles on a student
+  let sw=null,moved=false,tapAt=0;
+  const step=()=>cards[0].offsetWidth+20,clamp=i=>Math.max(0,Math.min(n-1,i));
+  layer.addEventListener("pointerdown",e=>{moved=false;if(e.button||e.target.closest("button"))return;sw={x:e.clientX,y:e.clientY,last:e.clientX,from:at}});
+  addEventListener("pointermove",e=>{if(!sw)return;const dx=e.clientX-sw.x,dy=e.clientY-sw.y;
+    if(!moved){if(Math.abs(dy)>10&&Math.abs(dy)>Math.abs(dx)){sw=null;return}if(Math.abs(dx)<10)return;moved=true}
+    api.drag((sw.last-e.clientX)*step()/unit);sw.last=e.clientX},{passive:true});
+  const lift=e=>{if(!sw)return;const s=sw,dx=e.clientX-s.x;sw=null;if(!moved)return;
+    api.go(clamp(s.from+(Math.abs(dx)<35?0:-Math.sign(dx)*Math.max(1,Math.round(Math.abs(dx)/unit)))),"smooth")};
+  addEventListener("pointerup",lift);addEventListener("pointercancel",lift);
+  // tap a card at the side to bring it over; double tap the one in front for the profile
+  layer.addEventListener("click",e=>{if(moved||e.target.closest("button"))return;const card=e.target.closest(".sv-card");
+    if(card&&+card.dataset.i!==at){api.go(+card.dataset.i,"smooth");return}
+    if(!card&&!e.target.closest(".sv-frame"))return;
+    const now=Date.now();if(now-tapAt<350){tapAt=0;api.profile(at)}else tapAt=now});
+  api.audio.addEventListener("play",sync);api.audio.addEventListener("pause",sync);
+  let saved="cards";try{saved=localStorage.getItem("studentView")||"cards"}catch{}
+  set(["cards","full","cover"].includes(saved)?saved:"cards");
+  return{render,set,el:i=>mode==="cards"?null:items[i]};
+}
 {const list=$("students"),to=(i,behavior)=>scrollTo({top:stTop+(WIPE+PAUSE)*H+i*step*SPEED,behavior});
 extras=studentFocus(studentStage,list,(i,b)=>{to(i,b);if(b==="instant"){cur=scrollY;draw()}},d=>scrollBy({top:d*SPEED,behavior:"instant"}));
+// Full and Cover use the same songs and profiles as the cards
+views=studentViews(studentStage,list,{audio,go:(i,b)=>to(i,b),drag:d=>scrollBy({top:d*SPEED,behavior:"instant"}),profile:i=>show(i),
+playing:card=>open===card&&!audio.paused,
+song:card=>{if(open===card&&!audio.paused){audio.pause();return Promise.resolve()}if(open!==card)flip(card);return audio.play()}});
+window.__svEl=views.el;
 // a tapped card also comes to the middle
 let later=0;list.addEventListener("click",e=>{const card=e.target.closest(".card");clearTimeout(later);if(card&&!e.target.closest(".back"))later=setTimeout(()=>{if(card.classList.contains("on"))to([...list.children].indexOf(card),"smooth")},330)});}
 addEventListener("scroll",wake,{passive:true});addEventListener("resize",()=>{if(stage.offsetWidth+"x"+stage.offsetHeight+"x"+$("students").offsetWidth!==sig)size()});addEventListener("load",size);document.fonts.ready.then(size);size();
