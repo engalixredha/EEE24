@@ -1021,6 +1021,58 @@ background-image:linear-gradient(180deg,transparent 6%,#ffffff80 6% 7.2%,transpa
 #gamev .ch .chcard,#gamev .ch .chpills{max-width:560px}
 }
 @media(min-width:900px) and (max-height:720px){#gamev .ch .chw{--bw:max(340px,min(calc(100dvh - 190px),700px))}}
+/* Our students: the opening's sky, the middle card in focus, and everyone on one page */
+#st .stage{background:radial-gradient(130% 90% at 50% 46%,#00216a,#001548 58%,#000d30)}
+#st .dust{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+#st h2,#students,.seeall{position:relative;z-index:1}
+.seeall{align-self:center;padding:11px 26px;border:1px solid #4d86ff;border-radius:999px;background:#0050fc26;color:#fff;font:500 .95rem Roboto,Poppins,system-ui,sans-serif;cursor:pointer}
+#everyone{position:fixed;inset:0;z-index:15;background:radial-gradient(130% 90% at 50% 42%,#00216a,#001548 58%,#000d30)}
+#everyone[hidden]{display:none}
+#everyone .dust{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+#everyone .wrap{position:relative;z-index:1;height:100%;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;padding:calc(12px + env(safe-area-inset-top,0px)) 12px calc(12px + env(safe-area-inset-bottom,0px))}
+#everyone header,#everyone .grid{flex:none;width:100%;max-width:560px;margin:0 auto}
+#everyone header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding:0 2px 14px}
+#everyone header h2{margin:0;padding:0;font-size:1.7rem;line-height:1.2}
+#everyone header p{margin:0;color:#8fb0ff;font-size:.7rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
+#everyone header button{flex:none;width:42px;height:48px;border:0;cursor:pointer;color:#fff;font-size:1rem;background:#4d86ff40;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+/* four by four, sized so that all sixteen fit on one screen */
+#everyone .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:min(calc((100vh - 118px)/4),calc((min(100vw,584px) - 48px)/4*1.75));grid-auto-rows:min(calc((100svh - 118px)/4),calc((min(100vw,584px) - 48px)/4*1.75));gap:8px;margin-bottom:auto;perspective:900px}
+#everyone .grid button{position:relative;min-width:0;padding:1.5px;border:0;cursor:pointer;color:#fff;font-family:Roboto,Poppins,system-ui,sans-serif;background:#4d86ff99;clip-path:polygon(0 0,100% 0,100% 89%,80% 100%,0 100%);transition:scale .18s;animation:allIn .7s cubic-bezier(.2,.8,.25,1) both;animation-delay:calc(.14s + var(--d)*70ms)}
+#everyone .grid button:active{scale:.93}
+@media(hover:hover){#everyone .grid button:hover{scale:1.05}}
+#everyone .pic{position:relative;display:grid;place-items:center;width:100%;height:100%;overflow:hidden;background:linear-gradient(160deg,#10307a,#000d30);color:#4d86ff;font-size:1.5rem;clip-path:polygon(0 0,100% 0,100% 89%,80% 100%,0 100%)}
+#everyone .pic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+#everyone .nm{color:#fff;position:absolute;left:0;right:0;bottom:0;padding:28px 6px 8px;text-align:left;line-height:1.2;background:linear-gradient(transparent,#000d30ee 70%)}
+#everyone .nm b{display:block;font-size:.72rem;font-weight:700;letter-spacing:.03em}
+#everyone .nm small{display:block;font-size:.55rem;font-weight:500;opacity:.8;overflow-wrap:anywhere}
+#everyone .tag{position:absolute;z-index:1;right:4px;bottom:38px;width:29%;rotate:8deg;filter:drop-shadow(0 3px 4px #000a)}
+#everyone .tag svg{display:block;width:100%;height:auto}
+@keyframes allIn{from{opacity:0;transform:translateY(24px) rotateY(-70deg) scale(.84)}}
+@media(prefers-reduced-motion:reduce){#everyone .grid button{animation:none}}
+/* the normal view */
+#st h2{margin-bottom:22px}
+.kick{position:relative;z-index:1;padding:0 max(20px,calc((100vw - 1100px)/2));margin:0;color:#8fb0ff;font:500 .72rem/1.6 Roboto,Poppins,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+#st{--cw:min(68vw,42vh,300px)}
+#st #students{touch-action:pan-y;padding:0 calc((100vw - var(--cw))/2)}
+#st #students .card{width:var(--cw)}
+#students .card{transform-origin:50% 50%}
+#students .card>p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#students .ph{position:relative;padding:1.5px;background:#4d86ff}
+#students .ph>img{clip-path:polygon(0 0,100% 0,100% 88%,84% 100%,0 100%);min-height:0}
+#students .ph:after{content:"♪";position:absolute;top:10px;right:10px;display:grid;place-items:center;width:28px;height:32px;background:#001548d9;color:#fff;font:600 .95rem/1 Roboto,system-ui,sans-serif;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#st .who,#st .pips{position:relative;z-index:1;align-self:center}
+#st .who{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;width:var(--cw);margin-top:20px}
+#st .who>div{min-width:0}
+#st .who b{display:block;font:400 2.6rem/1 "Bebas Neue","Oswald","Roboto Condensed",Roboto,sans-serif;letter-spacing:.04em}
+#st .who small{display:block;min-height:1.4em;color:#8fb0ff;font:500 .74rem/1.4 Roboto,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+#st .who>span{flex:none;color:#8fb0ff;font:500 .85rem/1 Roboto,system-ui,sans-serif;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+#st .who>span i{font:400 2.2rem/1 "Bebas Neue","Oswald","Roboto Condensed",Roboto,sans-serif;font-style:normal;color:#fff;margin-right:2px}
+.pips{display:flex;margin-top:10px}
+.pips button{display:grid;place-items:center;width:17px;height:26px;padding:0;border:0;background:none;cursor:pointer}
+.pips button:before{content:"";width:9px;height:10px;background:#4d86ff59;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);transition:scale .2s,background .2s}
+.pips button[aria-current]:before{background:#fff;scale:1.45}
+.seeall{margin-top:10px}
+@media(max-height:700px){#st h2{margin-bottom:12px}#st .who{margin-top:15px}#st .who b{font-size:2.1rem}.pips{margin-top:2px}.seeall{margin-top:4px;padding:8px 22px}}
 </style><body>
 <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><nav id="menu" hidden></nav>
 <header id="intro"><div class="stage hex"><canvas id="crest3d" role="img" aria-label="EEE28"></canvas><div id="mark"><svg class="logo" viewBox="20 10 895 930" role="img" aria-label="EEE28"><g class="pc"><path d="M40 255 L450 28 L450 118 L115 300 L118.8128034 513.02688988 L237.09508561 456.4299424 L237.93416522 519.51108591 L114.71291866 574.5692603 L111.19673157 721.85339355 L231.27224731 773.63024902 L232.45533752 842.10009766 L48.30292892 765.12561035 L40 255 Z" /></g><g class="pc"><path d="M258 291 L450 186 L450 271 L330 338 L329.99999752 502.61243055 L450 435.05004883 L450 511.18276759 L330.25793705 578.03826583 L329.04849243 819.22924805 L396.35470581 849.56726074 L396.46292114 920.23516846 L269.6161499 857.17828369 L258 291 Z" /></g><g class="pc"><path d="M478 28 L893 257 L893 331.21362305 L558 158 L558 201 L893 386 L893 473 L558 289 L557.15498958 473.68421053 L717.62408447 397.87530518 L795.99078369 440.75979614 L478.86123657 586.33972168 L478 28 Z" /></g><g transform="matrix(1 0 0 .929 -190 -14.36)"><g class="pc"><path transform="matrix(1, 0, 0, 0.963513076305389, 0, 36.8517913818359)" d="M607 715 L634 673 L788 595 L830 620 L830 735 L812 757 L671 859 L671 905 L830 826 L830 901 L607 1010 L607 848 L630 818 L762 720 L762 679 L671 720 L671 745 L607 777 L607 715 Z" fill-rule="evenodd" /></g><g class="pc"><path d="M850.71289062 626.83306885 L878 575 L1012 502 L1083 542 L1083 624 L1048 659 L1083 681 L1083 761.41870117 L1053 793.6706543 L888.93640137 872.6340332 L851 859 L851 759 L878 729 L851 710 L850.71289062 626.83306885 Z M920 622 L1011 574 L1011 633 L920 683 L920 622 Z M920 750 L1011 701 L1011 764 L920 810 L920 750 Z" fill-rule="evenodd" /></g></g></svg></div><div id="land"></div><div id="wipe"></div><p id="hint"></p></div></header>
@@ -3622,7 +3674,7 @@ const intro=$("intro"),st=$("st"),tri=$("tri"),stage=intro.firstElementChild,stu
 // Scroll tuning, in screen heights (SPEED: higher = slower students)
 const LOGO=2,HOLD=1.2,WIPE=1.8,PAUSE=.3,SPEED=1.8;
 const ps=$("ps"),pel=$("posts"),pcards=[...pel.children],HOLDP=.8,MOVEP=.45;let psTop=0,pstep=1,pact=-1;
-let sig="",cur=scrollY,raf=0,then=0,travel=0,H=1,W=1,stTop=0,triTop=0,triLen=1;
+let extras,step=1,sig="",cur=scrollY,raf=0,then=0,travel=0,H=1,W=1,stTop=0,triTop=0,triLen=1;
 const lens=paths.map(p=>p.getTotalLength());
 paths.forEach((p,i)=>p.style.strokeDasharray=lens[i]);
 // the 3D opening: it animates on its own, only until the next section has covered it
@@ -3643,6 +3695,7 @@ ease=x=>x*x*(3-2*x),round=x=>Math.round(x*1000)/1000,
 hex=s=>{const x=W/2,y=H/2,w=.866*s;return `polygon(${x}px ${y-s}px,${x+w}px ${y-s/2}px,${x+w}px ${y+s/2}px,${x}px ${y+s}px,${x-w}px ${y+s/2}px,${x-w}px ${y-s/2}px)`};
 function size(){H=stage.offsetHeight;W=stage.offsetWidth;
 travel=Math.max(0,$("students").offsetWidth-W);
+step=($("students").firstElementChild?.offsetWidth||0)+20;
 // snap the menu button onto a background hexagon near the top right
 const inset=parseFloat(getComputedStyle(menu).getPropertyValue("--sat"))||0;
 burger.style.left=(Math.floor((W-8)/56)-1)*56+"px";burger.style.top=16+97*Math.ceil(Math.max(0,inset-16)/97)+"px";
@@ -3662,6 +3715,7 @@ else{set($("mark"),"opacity",String(a?round(1-r):0));set($("mark"),"transform",`
 stage.classList.toggle("idle",lin>0);
 const x=travel*c((cur-stTop-(WIPE+PAUSE)*H)/(travel*SPEED||1));
 set($("students"),"transform",`translate3d(${-Math.round(x*2)/2}px,0,0)`);
+if(extras)extras.focus(x/step,x);
 const t=c((cur-triTop)/triLen),big=wide.matches;
 figs.forEach((g,i)=>{const v=big?(calm?+(t*3.2>=i):c((t*3.2-i)/.7)):(calm?1:c(t*3.4-i));set(g,"clipPath",`inset(0 ${round(100*(1-v))}% 0 0)`)});
 {const n=pcards.length;if(n){const per=HOLDP+MOVEP,u=Math.max(0,Math.min((n-1)*per+HOLDP,(cur-psTop)/H)),k=Math.min(n-1,Math.floor(u/per)),r=u-k*per,pos=k>=n-1?n-1:k+(r<HOLDP?0:ease((r-HOLDP)/MOVEP));
@@ -4597,6 +4651,85 @@ $("footlogo").innerHTML=$("crest").innerHTML;
 $("up").onclick=()=>scrollTo({top:0,behavior:"smooth"});$("year").textContent=new Date().getFullYear();
 burger.onclick=()=>toggle(menu.hidden);
 addEventListener("keydown",e=>{if(e.key==="Escape"&&!menu.hidden)toggle(false)});
+
+/* Our students: focus on the middle card, swipe, dots and the See all page */
+/* slow blue particles behind whatever is in host */
+function studentDust(host,calm){
+  // particles
+  const cv=document.createElement("canvas");cv.className="dust";cv.setAttribute("aria-hidden","true");host.prepend(cv);
+  const g=cv.getContext("2d"),sprite=c=>{const s=document.createElement("canvas");s.width=s.height=32;const x=s.getContext("2d"),r=x.createRadialGradient(16,16,0,16,16,16);r.addColorStop(0,c);r.addColorStop(.3,c);r.addColorStop(1,c+"00");x.fillStyle=r;x.fillRect(0,0,32,32);return s},
+  inks=["#4d86ff","#8fb0ff","#eef3ff"].map(sprite);
+  let P=[],W=0,H=0,shift=0,frame=0,last=0,seen=false;
+  function paint(t,dt){g.clearRect(0,0,W,H);g.globalCompositeOperation="lighter";
+    for(const d of P){d.x+=(d.vx+8*Math.sin(t*d.q+d.p))*dt;d.y+=(d.vy+6*Math.cos(t*d.q*1.3+d.p*2))*dt;
+      if(d.y<-20){d.y=H+20;d.x=Math.random()*W}
+      const x=(((d.x-shift*(.04+d.z*.18))%(W+40))+W+40)%(W+40)-20;
+      g.globalAlpha=d.a*(.7+.3*Math.sin(t*1.7*d.q+d.p*3));g.drawImage(d.c,x-d.s/2,d.y-d.s/2,d.s,d.s)}}
+  function run(ms){frame=0;if(!seen||document.hidden)return;paint(ms/1000,Math.min(.05,(ms-last)/1000||0));last=ms;frame=requestAnimationFrame(run)}
+  const wake=()=>{if(!frame&&seen&&!calm){last=performance.now();frame=requestAnimationFrame(run)}};
+  function size(){const dpr=Math.min(devicePixelRatio||1,2),w=host.clientWidth,h=host.clientHeight;if(!w||!h||w===W&&h===H)return;W=w;H=h;cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0);
+    P=Array.from({length:Math.round(Math.min(240,W*H/1900))},(_,i)=>{const z=Math.random(),big=false;return{x:Math.random()*W,y:Math.random()*H,z,vx:(Math.random()-.5)*10,vy:-3-Math.random()*10,s:big?14+z*16:2+z*z*5.5,a:big?.13:.3+z*.6,c:inks[i%8===0?2:i%3===0?1:0],p:Math.random()*6.28,q:.2+Math.random()*.6}});paint(0,0)}
+  new ResizeObserver(size).observe(host);size();
+  new IntersectionObserver(e=>{seen=e[e.length-1].isIntersecting;wake()}).observe(host);
+  document.addEventListener("visibilitychange",wake);
+  return{move(x){shift=x;if(calm)paint(0,0)}};
+}
+/* Our students: drifting particles, focus on the middle card, and a "See all" page. goTo(i) scrolls to card i. */
+function studentExtras(stage,list,goTo,drag){
+  const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,cards=()=>[...list.children];
+  const sky=studentDust(stage,calm);
+  // the middle card faces you; the others turn towards it, and its name is set large underneath
+  const make=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html)e.innerHTML=html;return e},n=cards().length,
+  head=stage.querySelector("h2"),who=make("div","who","<div><b></b><small></small></div><span><i></i>/ "+n+"</span>"),pips=make("div","pips");
+  head.before(make("p","kick","EEE28 · "+n+" students"));list.after(who,pips);
+  cards().forEach((c,i)=>{const b=make("button");b.type="button";b.setAttribute("aria-label",c.querySelector(":scope>p").textContent);b.onclick=()=>goTo(i,"smooth");pips.append(b)});
+  let now=-1;
+  function focus(pos,x){sky.move(x);
+    cards().forEach((c,i)=>{const v=c.classList.contains("on")?0:Math.max(-1,Math.min(1,i-pos)),d=Math.abs(v),k=d*d*(3-2*d);
+      c.style.transform=`translateX(${(-16*v).toFixed(1)}px) perspective(900px) rotateY(${(-30*v).toFixed(2)}deg) scale(${(1.04-.13*k).toFixed(3)})`;c.style.opacity=(1-.5*k).toFixed(3)});
+    const at=Math.max(0,Math.min(n-1,Math.round(pos)));if(at===now)return;
+    const [first,...rest]=cards()[at].querySelector(":scope>p").textContent.split(" "),text=who.firstChild,up=at>now?1:-1;now=at;
+    text.firstChild.textContent=first;text.lastChild.textContent=rest.join(" ");who.querySelector("i").textContent=String(at+1).padStart(2,"0");
+    if(!calm)text.animate([{opacity:0,transform:`translateX(${18*up}px)`},{opacity:1,transform:"none"}],{duration:320,easing:"cubic-bezier(.2,.8,.2,1)"});
+    [...pips.children].forEach((b,i)=>i===at?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current"))}
+  // swipe sideways too: the cards follow the finger, then settle on one
+  let sw=null,swiped=false;
+  stage.addEventListener("pointerdown",e=>{swiped=false;if(e.button||!list.contains(e.target)||e.target.closest(".back"))return;sw={x:e.clientX,y:e.clientY,at:e.clientX,from:now,on:false}});
+  addEventListener("pointermove",e=>{if(!sw)return;const dx=e.clientX-sw.x,dy=e.clientY-sw.y;
+    if(!sw.on){if(Math.abs(dy)>10&&Math.abs(dy)>Math.abs(dx)){sw=null;return}if(Math.abs(dx)<10)return;sw.on=true}
+    drag(sw.at-e.clientX);sw.at=e.clientX},{passive:true});
+  const lift=e=>{if(!sw)return;const s=sw,dx=e.clientX-s.x;sw=null;if(!s.on)return;swiped=true;
+    const step=list.children[0].offsetWidth+20,by=Math.abs(dx)<35?0:-Math.sign(dx)*Math.max(1,Math.round(Math.abs(dx)/step));goTo(Math.max(0,Math.min(n-1,s.from+by)),"smooth")};
+  addEventListener("pointerup",lift);addEventListener("pointercancel",lift);
+  stage.addEventListener("click",e=>{if(swiped){swiped=false;e.stopPropagation();e.preventDefault()}},true);
+  // everyone on one page
+  const more=document.createElement("button");more.type="button";more.className="seeall";more.textContent="See all "+cards().length;pips.after(more);
+  const all=document.createElement("div");all.id="everyone";all.hidden=true;all.setAttribute("role","dialog");all.setAttribute("aria-modal","true");all.setAttribute("aria-label","All students");
+  all.innerHTML='<div class="wrap"><header><div><h2>Our students</h2><p></p></div><button type="button" aria-label="Close">✕</button></header><div class="grid"></div></div>';document.body.append(all);
+  const grid=all.querySelector(".grid"),shut=all.querySelector("header button");let move=null,leaving=false;
+  studentDust(all,calm);
+  // the page opens and shuts as a hexagon, like the site itself, growing from whatever was tapped
+  const hex=(x,y,s)=>{const w=.866*s;return`polygon(${x}px ${y-s}px,${x+w}px ${y-s/2}px,${x+w}px ${y+s/2}px,${x}px ${y+s}px,${x-w}px ${y+s/2}px,${x-w}px ${y-s/2}px)`};
+  const wipe=(from,opening)=>{const r=from.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,W=all.clientWidth,H=all.clientHeight,
+    s=Math.max(...[[0,0],[W,0],[0,H],[W,H]].map(([a,b])=>Math.max(Math.abs(a-x)/.866,Math.abs(b-y)+.578*Math.abs(a-x))))+2,k=[{clipPath:hex(x,y,0)},{clipPath:hex(x,y,s)}];
+    return all.animate(opening?k:k.reverse(),{duration:calm?1:opening?650:500,easing:"cubic-bezier(.45,0,.2,1)",fill:"both"})};
+  const close=(from=shut)=>{if(all.hidden||leaving)return;leaving=true;document.body.style.overflow="";if(move)move.cancel();move=wipe(from,false);
+    move.onfinish=()=>{all.hidden=true;move.cancel();leaving=false;more.focus({preventScroll:true})}};
+  more.onclick=()=>{grid.innerHTML="";cards().forEach((c,i)=>{const img=c.querySelector(".ph img"),name=c.querySelector(":scope>p").textContent,[first,...rest]=name.split(" "),b=document.createElement("button");
+      b.type="button";b.setAttribute("aria-label",name);b.style.setProperty("--d",i%4+Math.floor(i/4));b.innerHTML='<span class="pic"><span class="nm"><b></b><small></small></span></span>';
+      const pic=b.firstChild,nm=pic.firstChild;nm.firstChild.textContent=first;nm.lastChild.textContent=rest.join(" ");
+      if(img){const m=new Image;m.src=img.getAttribute("src");m.alt="";pic.prepend(m)}else pic.prepend(c.querySelector(".ph").textContent);
+      const won=c.querySelector(".sticker:not(.bk)");if(won){const t=won.cloneNode(true);t.className="tag";pic.append(t)}
+      b.onclick=()=>{close(b);goTo(i,"instant")};grid.append(b)});
+    all.querySelector("header p").textContent="EEE28 · "+cards().length+" students";
+    all.hidden=false;leaving=false;document.body.style.overflow="hidden";if(move)move.cancel();move=wipe(more,true);move.onfinish=()=>move.cancel();shut.focus({preventScroll:true})};
+  shut.onclick=()=>close();addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+  return{focus};
+}
+{const list=$("students"),to=(i,behavior)=>scrollTo({top:stTop+(WIPE+PAUSE)*H+i*step*SPEED,behavior});
+extras=studentExtras(studentStage,list,(i,b)=>{to(i,b);if(b==="instant"){cur=scrollY;draw()}},d=>scrollBy({top:d*SPEED,behavior:"instant"}));
+// a tapped card also comes to the middle
+list.addEventListener("click",e=>{const card=e.target.closest(".card");if(card&&!e.target.closest(".back"))to([...list.children].indexOf(card),"smooth")});}
 addEventListener("scroll",wake,{passive:true});addEventListener("resize",()=>{if(stage.offsetWidth+"x"+stage.offsetHeight+"x"+$("students").offsetWidth!==sig)size()});addEventListener("load",size);document.fonts.ready.then(size);size();
 addEventListener("hashchange",route);route();
 </script><script>
