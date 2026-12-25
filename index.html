@@ -4654,7 +4654,7 @@ addEventListener("keydown",e=>{if(e.key==="Escape"&&!menu.hidden)toggle(false)})
 
 /* Our students: focus on the middle card, swipe, dots and the See all page */
 /* slow blue particles behind whatever is in host */
-function studentDust(host,calm){
+function studentSky(host,calm){
   // particles
   const cv=document.createElement("canvas");cv.className="dust";cv.setAttribute("aria-hidden","true");host.prepend(cv);
   const g=cv.getContext("2d"),sprite=c=>{const s=document.createElement("canvas");s.width=s.height=32;const x=s.getContext("2d"),r=x.createRadialGradient(16,16,0,16,16,16);r.addColorStop(0,c);r.addColorStop(.3,c);r.addColorStop(1,c+"00");x.fillStyle=r;x.fillRect(0,0,32,32);return s},
@@ -4675,9 +4675,9 @@ function studentDust(host,calm){
   return{move(x){shift=x;if(calm)paint(0,0)}};
 }
 /* Our students: drifting particles, focus on the middle card, and a "See all" page. goTo(i) scrolls to card i. */
-function studentExtras(stage,list,goTo,drag){
+function studentFocus(stage,list,goTo,drag){
   const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,cards=()=>[...list.children];
-  const sky=studentDust(stage,calm);
+  const sky=studentSky(stage,calm);
   // the middle card faces you; the others turn towards it, and its name is set large underneath
   const make=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html)e.innerHTML=html;return e},n=cards().length,
   head=stage.querySelector("h2"),who=make("div","who","<div><b></b><small></small></div><span><i></i>/ "+n+"</span>"),pips=make("div","pips");
@@ -4707,7 +4707,7 @@ function studentExtras(stage,list,goTo,drag){
   const all=document.createElement("div");all.id="everyone";all.hidden=true;all.setAttribute("role","dialog");all.setAttribute("aria-modal","true");all.setAttribute("aria-label","All students");
   all.innerHTML='<div class="wrap"><header><div><h2>Our students</h2><p></p></div><button type="button" aria-label="Close">✕</button></header><div class="grid"></div></div>';document.body.append(all);
   const grid=all.querySelector(".grid"),shut=all.querySelector("header button");let move=null,leaving=false;
-  studentDust(all,calm);
+  studentSky(all,calm);
   // the page opens and shuts as a hexagon, like the site itself, growing from whatever was tapped
   const hex=(x,y,s)=>{const w=.866*s;return`polygon(${x}px ${y-s}px,${x+w}px ${y-s/2}px,${x+w}px ${y+s/2}px,${x}px ${y+s}px,${x-w}px ${y+s/2}px,${x-w}px ${y-s/2}px)`};
   const wipe=(from,opening)=>{const r=from.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,W=all.clientWidth,H=all.clientHeight,
@@ -4727,9 +4727,9 @@ function studentExtras(stage,list,goTo,drag){
   return{focus};
 }
 {const list=$("students"),to=(i,behavior)=>scrollTo({top:stTop+(WIPE+PAUSE)*H+i*step*SPEED,behavior});
-extras=studentExtras(studentStage,list,(i,b)=>{to(i,b);if(b==="instant"){cur=scrollY;draw()}},d=>scrollBy({top:d*SPEED,behavior:"instant"}));
+extras=studentFocus(studentStage,list,(i,b)=>{to(i,b);if(b==="instant"){cur=scrollY;draw()}},d=>scrollBy({top:d*SPEED,behavior:"instant"}));
 // a tapped card also comes to the middle
-list.addEventListener("click",e=>{const card=e.target.closest(".card");if(card&&!e.target.closest(".back"))to([...list.children].indexOf(card),"smooth")});}
+let later=0;list.addEventListener("click",e=>{const card=e.target.closest(".card");clearTimeout(later);if(card&&!e.target.closest(".back"))later=setTimeout(()=>{if(card.classList.contains("on"))to([...list.children].indexOf(card),"smooth")},330)});}
 addEventListener("scroll",wake,{passive:true});addEventListener("resize",()=>{if(stage.offsetWidth+"x"+stage.offsetHeight+"x"+$("students").offsetWidth!==sig)size()});addEventListener("load",size);document.fonts.ready.then(size);size();
 addEventListener("hashchange",route);route();
 </script><script>
