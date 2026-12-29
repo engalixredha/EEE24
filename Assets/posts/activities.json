@@ -32,10 +32,10 @@
    ]
   },
   {
-   "date": "2026-12-31",
+   "date": "2026-12-30",
    "title": "Power Engineering Exam",
    "time": "9:00 AM – 12:00 PM",
-   "deadline": "2026-12-31T09:00:00",
+   "deadline": "2026-12-30T09:00:00",
    "exam": true,
    "icons": [
     "power"
@@ -44,18 +44,18 @@
   {
    "date": "2027-01-05",
    "title": "Probability Methods Exam",
-   "time": "12:00 PM – 3:00 PM",
-   "deadline": "2027-01-05T12:00:00",
+   "time": "9:00 AM – 12:00 PM",
+   "deadline": "2027-01-05T09:00:00",
    "exam": true,
    "icons": [
     "prob"
    ]
   },
   {
-   "date": "2027-01-11",
+   "date": "2027-01-10",
    "title": "Electromagnetic Fields Exam",
    "time": "9:00 AM – 12:00 PM",
-   "deadline": "2027-01-11T09:00:00",
+   "deadline": "2027-01-10T09:00:00",
    "exam": true,
    "icons": [
     "em"
